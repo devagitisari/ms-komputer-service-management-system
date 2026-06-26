@@ -1,0 +1,366 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+/* ── WRAPPER ─────────────────────────────────────────────────────────────── */
+.mp-container {
+    width: 100%;
+    min-height: 100vh;
+    background-color: #eeeff3;
+    font-family: 'Inter', sans-serif;
+    box-sizing: border-box;
+}
+
+.mp-wrapper {
+    margin-left: 260px;
+    width: calc(100% - 260px);
+    min-height: 100vh;
+    padding: 28px 30px 40px;
+    box-sizing: border-box;
+}
+
+/* ── HEADER PAGE ─────────────────────────────────────────────────────────── */
+.mp-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.mp-header-left h1 {
+    font-size: 26px;
+    font-weight: 700;
+    color: #1e293b;
+    margin: 0 0 4px;
+    letter-spacing: -0.5px;
+}
+
+.mp-header-left p {
+    font-size: 14px;
+    color: #64748b;
+    margin: 0;
+}
+
+/* ── TABLE PANEL ─────────────────────────────────────────────────────────── */
+.mp-tablepanel { width: 100%; }
+.mp-table-section { width: 100%; }
+
+/* ── SEARCH ──────────────────────────────────────────────────────────────── */
+.mp-search {
+    width: 100%;
+    padding: 11px 16px;
+    margin-bottom: 16px;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    font-size: 13px;
+    font-family: 'Inter', sans-serif;
+    background: #ffffff;
+    color: #1e293b;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+    box-sizing: border-box;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.mp-search:focus {
+    outline: none;
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.mp-search::placeholder { color: #94a3b8; }
+
+/* ── TABLE WRAP ──────────────────────────────────────────────────────────── */
+.mp-table-wrap {
+    background: #ffffff;
+    border-radius: 14px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.07);
+    overflow: hidden;
+}
+
+/* ── TABLE INFO BAR ──────────────────────────────────────────────────────── */
+.mp-table-info {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 13px 20px;
+    border-bottom: 1px solid #f1f5f9;
+    font-size: 13px;
+    color: #475569;
+}
+
+.mp-info-icon {
+    font-size: 18px;
+    color: #3b82f6;
+    flex-shrink: 0;
+}
+
+.mp-table-info strong { color: #1e293b; }
+
+/* ── TABLE BASE ──────────────────────────────────────────────────────────── */
+.mp-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+.mp-table thead th:nth-child(1) { width: 100px; }
+.mp-table thead th:nth-child(2) { width: 35%; }
+.mp-table thead th:nth-child(3) { width: 45%; }
+.mp-table thead th:nth-child(4) { width: 100px; }
+
+/* ── THEAD ───────────────────────────────────────────────────────────────── */
+.mp-table thead tr {
+    background-color: #f0f7ff;
+    border-bottom: 1px solid #dbeafe;
+}
+
+.mp-table thead th {
+    font-size: 11px;
+    font-weight: 700;
+    color: #64748b;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+    white-space: nowrap;
+    padding: 13px 0;        /* vertical only — horizontal handled per-class */
+}
+
+/* ID & Aksi — centered */
+.mp-table thead th.th-center {
+    text-align: center;
+    padding-left: 8px;
+    padding-right: 8px;
+}
+
+/*
+  Nama header — indent to align with name text inside the cell.
+  Cell padding-left = 20px, avatar = 38px, gap = 12px → total = 70px
+*/
+.mp-table thead th.th-nama {
+    text-align: left;
+    padding-left: 70px;
+    padding-right: 16px;
+}
+
+/*
+  Email & Telepon header — align with text content.
+  Cell padding-left = 20px
+*/
+.mp-table thead th.th-contact {
+    text-align: left;
+    padding-left: 20px;
+    padding-right: 16px;
+}
+
+/* ── TBODY ───────────────────────────────────────────────────────────────── */
+.mp-table tbody td {
+    padding: 13px 20px;
+    border-bottom: 1px solid #f1f5f9;
+    font-size: 13px;
+    color: #334155;
+    vertical-align: middle;
+}
+
+.mp-table tbody tr:last-child td { border-bottom: none; }
+.mp-table tbody tr:hover         { background: #f8fafc; transition: background 0.12s; }
+
+/* ── STATE ROWS ──────────────────────────────────────────────────────────── */
+.mp-center {
+    text-align: center !important;
+    color: #94a3b8;
+    padding: 40px 0 !important;
+    font-size: 13px;
+}
+
+.mp-error { color: #ef4444; }
+
+/* ── KOLOM ID ────────────────────────────────────────────────────────────── */
+.mp-id {
+    text-align: center;
+    font-size: 12px;
+    font-weight: 600;
+    color: #94a3b8;
+    padding-left: 8px !important;
+    padding-right: 8px !important;
+}
+
+/* ── KOLOM NAMA ──────────────────────────────────────────────────────────── */
+.mp-info-user {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.mp-ava {
+    width: 38px;
+    height: 38px;
+    flex-shrink: 0;
+    background: linear-gradient(135deg, #dbeafe 0%, #bfdbfe 100%);
+    color: #2563eb;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 12px;
+    letter-spacing: 0.5px;
+}
+
+.mp-namanya {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 0;
+    min-width: 0;
+}
+
+.mp-nama {
+    font-size: 13.5px;
+    font-weight: 600;
+    color: #1e293b;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    line-height: 1.4;
+}
+
+/* ── KOLOM EMAIL & TELEPON ───────────────────────────────────────────────── */
+.mp-email-telp {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 3px;
+    /* match total height to Nama cell so rows look balanced */
+    min-height: 38px;
+}
+
+.mp-email {
+    font-size: 13px;
+    font-weight: 500;
+    color: #334155;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    line-height: 1.4;
+}
+
+.mp-telp {
+    font-size: 11.5px;
+    font-weight: 400;
+    color: #94a3b8;
+    line-height: 1.4;
+}
+
+/* ── KOLOM AKSI ──────────────────────────────────────────────────────────── */
+.mp-aksi-wrap {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+}
+
+.mp-btn-detail {
+    background: transparent;
+    border: none;
+    color: #3b82f6;
+    font-size: 18px;
+    cursor: pointer;
+    padding: 7px 8px;
+    border-radius: 8px;
+    transition: background 0.2s, color 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 1;
+}
+
+.mp-btn-detail:hover {
+    background: #dbeafe;
+    color: #1d4ed8;
+}
+
+/*Pagination*/
+.mp-pagination-container {
+    padding: 0;
+}
+
+.mp-pagination {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    padding: 10px 16px;
+    margin-top: 10px;
+    background-color: #fff;
+    border-top: 1px solid #f1f5f9;
+    border-radius: 0 0 14px 14px;
+}
+
+.mp-pagination-info {
+    font-size: 11px;
+    font-weight: 700;
+    color: #64748b;
+    text-transform: uppercase;
+    margin: 0;
+    line-height: 1;
+    align-self: center;
+}
+
+.mp-pagination-buttons {
+    display: flex;
+    gap: 8px;
+}
+
+.mp-btn-page {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #e2e8f0;
+    background: #fff;
+    border-radius: 6px;
+    color: #64748b;
+    cursor: pointer;
+    font-size: 13px;
+    transition: background 0.2s, color 0.2s;
+}
+
+.mp-btn-page:hover:not(:disabled):not(.active) {
+    background: #f1f5f9;
+    color: #1e293b;
+}
+
+.mp-btn-page:disabled {
+    cursor: not-allowed;
+    opacity: 0.4;
+}
+
+.mp-btn-page.active {
+    background-color: #2563eb;
+    color: #fff;
+    border-color: #2563eb;
+    box-shadow: 0 4px 10px rgba(37, 99, 235, 0.3);
+}
+
+/* ── RESPONSIVE ──────────────────────────────────────────────────────────── */
+@media (max-width: 900px) {
+    .mp-wrapper {
+        margin-left: 0;
+        width: 100%;
+        padding: 16px;
+    }
+
+    .mp-header { flex-direction: column; align-items: flex-start; }
+
+    .mp-table {
+        table-layout: auto;
+        display: block;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .mp-table thead th.th-nama {
+        padding-left: 16px;   /* reset on mobile — avatar wraps */
+    }
+}

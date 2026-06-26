@@ -1,0 +1,461 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+/* Dashboard.css */
+.detailservice-container {
+    display: flex;
+    /* Membuat Sidebar dan Main Content berjejer ke samping */
+    height: auto;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.maindetserv-wrapper {
+    flex: 1;
+    /* Mengambil sisa ruang yang ada */
+    background-color: #eeeff3;
+    margin-left: 260px;
+}
+
+/* Container utama (opsional, untuk padding saja) */
+.headerdetserv {
+    padding: 20px 30px 20px 30px;
+}
+
+/* Judul tetap di atas karena h1 adalah elemen blok */
+.headerdetserv h1 {
+    margin-bottom: 5px;
+    letter-spacing: -0.5px;
+    text-align: left;
+    font-size: 26px;
+    font-weight: 600;
+    color: #1e293b;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Pembungkus yang kita buat jadi Flexbox */
+.text-and-button {
+    display: flex;
+    justify-content: space-between;
+    /* Lempar deskripsi ke kiri, tanggal ke kanan */
+    align-items: center;
+    /* Supaya sejajar secara vertikal */
+    width: 100%;
+    /* Pastikan memenuhi lebar dashboard */
+    color: #1e293b;
+}
+
+.text-and-button p {
+    font-size: 16px;
+    font-weight: 400;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Styling tambahan untuk ikon dan teks tanggal agar rapi */
+.dua-button {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.dua-button button {
+    background: #fff;
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.dua-button .btn-discard-changedetail {
+    background: #e74a4a;
+    color: #ffffff;
+}
+
+.dua-button .btn-update-detper {
+    background: #3295ca;
+    color: #ffffff;
+}
+
+.isi-inti {
+    display: flex;
+    gap: 20px;
+    padding: 0 30px 20px 30px;
+}
+
+.bgian-kiri {
+    flex: 1;
+    /* Kolom lebih kecil */
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.bgian-kanan {
+    flex: 2;
+    /* Kolom lebih besar */
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.card-info,
+.card-main {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.card-info .info-item:not(:last-child) {
+    margin-bottom: 10px;
+}
+
+.header-card {
+    display: flex;
+    gap: 10px;
+    justify-content: left;
+    align-items: center;
+    background: #d7e6ef;
+    padding: 8px 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+}
+
+.header-card .icon-headcard {
+    font-size: 20px;
+    width: 20px;
+    height: 20px;
+    color: #1e293b;
+}
+
+.header-card h3 {
+    font-size: 14px;
+    font-weight: 700;
+    font-family: 'Inter', sans-serif;
+    color: #1e293b;
+    margin: 0;
+}
+
+.info-item {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+    margin-bottom: 12px;
+    width: 100%;
+}
+
+.info-item:first-of-type {
+    margin-top: 0;
+}
+
+.info-item:last-of-type {
+    margin-bottom: 0;
+}
+
+.info-item label {
+    margin: 0;
+    font-size: 11px;
+    font-weight: 700;
+    color: #64748b;
+    text-transform: uppercase;
+}
+
+.info-item p {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 500;
+    color: #1e293b;
+}
+
+.info-item label,
+.info-item p {
+    width: 100%;
+    text-align: left;
+}
+
+.section-label {
+    font-size: 14px;
+    font-weight: 700;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    background: #d7e6ef;
+    color: #1e293b;
+    padding: 5px 15px;
+    width: 100%;
+    box-sizing: border-box;
+    margin-bottom: 10px;
+}
+
+.row-detail {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    line-height: 2;
+}
+
+.row-detail span {
+    color: #a5b1be;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.row-detail strong {
+    color: #1e293b;
+    font-size: 12px;
+}
+
+/*INI UTK CARD-INFO TIMELENI*/
+.row-detail-timeline {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    line-height: 2;
+}
+
+.row-detail-timeline span {
+    color: #4283ca;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.row-detail-timeline strong {
+    color: #1e293b;
+    font-size: 12px;
+}
+
+/*SETTINGN YG KANAN*/
+.card-main h3 {
+    font-size: 16px;
+    font-weight: 700;
+    display: flex;
+    justify-content: flex-start;
+    /* Menggantikan left untuk standar flexbox */
+    align-items: center;
+    /* Agar teks rata tengah secara vertikal */
+    background: #d7e6ef;
+    color: #1e293b;
+
+    /* --- TAMBAHKAN INI --- */
+    padding: 5px 15px;
+    border-radius: 4px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.isi-keluhan {
+    font-size: 12px;
+    font-weight: 500;
+    color: #1e293b;
+    line-height: 1.5;
+    text-align: justify;
+    margin-top: 10px;
+}
+
+.card-main-kontrol {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.head-cardmain-detserv {
+    font-size: 14px;
+    gap: 10px;
+    font-weight: 700;
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    color: #a8a8a8;
+}
+
+.head-cardmain-detserv h3 {
+    font-size: 16px;
+    font-weight: 700;
+    color: #a8a8a8;
+}
+
+.head-cardmain-detserv .icon-cardmain {
+    font-size: 20px;
+    width: 20px;
+    height: 20px;
+    color: #a8a8a8;
+}
+
+/*DROPDOWN STATUS*/
+.dd-status {
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+    line-height: 1.5;
+}
+
+.dd-status label {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-size: 12px;
+    font-weight: 700;
+    color: #a5b1be;
+}
+
+.dd-status .status-dropdown {
+    color: #1e293b;
+    border: none;
+    font-size: 14px;
+    font-weight: 700;
+    background: white;
+    border: 2px solid #dbdbdb;
+    padding: 10px 15px;
+    border-radius: 4px;
+    width: 100%;
+    box-sizing: border-box;
+    margin-bottom: 20px;
+}
+
+.technician-assigned-info {
+    color: #1e293b;
+    font-size: 14px;
+    font-weight: 500;
+    background-color: #f8fafc;
+    border: 1.5px solid #e2e8f0;
+    padding: 10px 14px;
+    border-radius: 4px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.section-label-biaya {
+    font-size: 12px;
+    font-weight: 700;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    color: #a5b1be;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.daftar-biaya-container {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 10px;
+}
+
+.daftar-biaya {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.daftar-biaya span {
+    font-size: 13px;
+    color: #64748b;
+    font-weight: 600;
+}
+
+/* Container Input */
+.input-group-service {
+    display: flex;
+    align-items: center;
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    padding: 3px 12px;
+    width: 350px;
+    /* Sesuaikan lebar kolom biaya */
+}
+
+.input-group-service .prefix {
+    color: #1e293b;
+    font-weight: 700;
+    margin-right: 5px;
+}
+
+.input-group-service input {
+    border: none;
+    outline: none;
+    width: 100%;
+    font-weight: 700;
+    color: #1e293b;
+    text-align: left;
+    background: transparent;
+}
+
+.disabled-service {
+    background: #ebebeb;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    padding: 3px 12px;
+    width: 350px;
+    /* Sesuaikan lebar kolom biaya */
+}
+
+.disabled-service input,
+.disabled-service input[readonly],
+.disabled-service input[disabled] {
+    cursor: not-allowed;
+    color: #475569;
+    background-color: transparent !important;
+    background: none !important;
+}
+
+.total-section {
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 2px dashed #eee;
+}
+
+/* ===== BREADCRUMBS ===== */
+.breadcrumbs-detserv {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    margin-bottom: 8px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.breadcrumb-link {
+    color: #3b82f6;
+    cursor: pointer;
+    transition: color 0.15s;
+}
+
+.breadcrumb-link:hover {
+    color: #1d4ed8;
+    text-decoration: underline;
+}
+
+.breadcrumb-separator {
+    font-size: 16px;
+    color: #94a3b8;
+}
+
+.breadcrumb-current {
+    color: #64748b;
+    font-weight: 600;
+}
+
+.timeline-status {
+    display: block;
+    font-size: 13px;
+    font-weight: 700;
+    color: #1e293b;
+    margin-bottom: 4px;
+}
+
+.timeline-note {
+    display: block;
+    font-size: 12px;
+    font-weight: 500 !important;
+    color: #64748b !important;
+    line-height: 1.5;
+}

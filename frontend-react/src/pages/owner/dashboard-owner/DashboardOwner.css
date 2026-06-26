@@ -1,0 +1,555 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+/* ========= WRAPPER SELURUH============= */
+.db-owner-wrap {
+    height: auto;
+    background-color: #eeeff3;
+    padding: 28px 28px 40px;
+    margin-left: 260px;
+    font-family: 'Inter', sans-serif;
+    color: #000000;
+}
+
+/* ========= TOP BAR NYAAA ============= */
+.db-owner-topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 28px;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.db-owner-sambutan {
+    font-size: 28px;
+    font-weight: 700;
+    color: #1e2535;
+    margin: 0 0 4px;
+}
+
+.db-owner-anaksambutan {
+    font-size: 13px;
+    color: #64748b;
+    margin: 0;
+}
+
+.db-owner-topbar-kanan {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.db-owner-topbar-kanan {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.db-owner-tgl {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 16px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    color: #1e2535;
+    font-size: 13px;
+    font-weight: 500;
+    font-family: 'Inter', sans-serif;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+    white-space: nowrap;
+}
+
+.db-owner-tgl-icon {
+    font-size: 16px;
+    color: #2563eb;
+    flex-shrink: 0;
+}
+
+/* ========= BAGIAN MAIN ============= */
+.db-owner-main {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 20px;
+    align-items: start;
+}
+
+/* ========= MAIN BAGIAN KIRI ============= */
+.db-owner-kiri {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* ========= MAIN BAGIAN KANAN ============= */
+.db-owner-kanan {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* ========= PENGATURAN CARD KANANNYA ============= */
+.db-card {
+    border-radius: 14px;
+    padding: 20px;
+}
+
+.db-card-putih {
+    background: #ffffff;
+}
+
+.db-card-ulasan {
+    background: linear-gradient(#FFFFFF 10%, #d3dff9 100%, #2564ebd6 100%);
+    border: 1.5px solid #6ea0fd55;
+}
+
+.db-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 14px;
+}
+
+.db-card-label {
+    font-size: 12px;
+    font-weight: 700;
+    color: #1e2535;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    display: flex;
+    align-items: center;
+}
+
+/* ======== BUBBLE ULASAN ========== */
+.db-review-rating {
+    display: flex;
+    align-items: baseline;
+    gap: 6px;
+    margin-bottom: 4px;
+}
+
+.db-icon-bintang {
+    font-size: 28px;
+    color: #fbbf24;
+    flex-shrink: 0;
+}
+
+.db-rating-ratingdidapat {
+    font-size: 36px;
+    font-weight: 800;
+    color: #1e2535;
+    line-height: 1;
+}
+
+.db-rating-ratingpas {
+    font-size: 16px;
+    color: #2e2e2e;
+    font-weight: 500;
+}
+
+.db-rating-sub {
+    font-size: 12px;
+    color: #2e2e2e;
+    margin: 0 0 16px;
+}
+
+/* === RATING YG DI SCROLL === */
+.db-review-scroller {
+    position: relative;
+    height: 90px;          /* tinggi area tampil 1 card */
+    overflow: hidden;
+}
+
+.db-review-card {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 220px;
+    background: rgba(255, 255, 255, 0.128);
+    border: 1px solid rgba(255, 255, 255, 0.409);
+    border-radius: 10px;
+    padding: 10px 14px;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.5s ease, transform 0.5s ease;
+    pointer-events: none;
+}
+
+.db-review-card.db-review-active {
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+}
+
+.db-review-card.db-review-exit {
+    opacity: 0;
+    transform: translateY(-20px);
+}
+
+.db-review-meta {
+    font-size: 10px;
+    color: #1e2535;
+    font-weight: 600;
+    margin: 0 0 5px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.db-review-text {
+    font-size: 11px;
+    color: #1e2535;
+    margin: 0;
+    line-height: 1.5;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+
+/* ====== UTK STATUS ANTRIAN ==========*/
+.db-infoantrian-inti {
+    text-align: center;
+    padding: 16px 0 12px;
+}
+
+.db-infoantrian-total {
+    font-size: 36px;
+    font-weight: 800;
+    color: #1e2535;
+    margin: 0 0 4px;
+    line-height: 1;
+}
+
+.db-infoantrian-sub {
+    font-size: 12px;
+    color: #64748b;
+    margin: 0;
+}
+
+.db-infoantrian-divider {
+    height: 1px;
+    background: #e2e8f0;
+    margin: 14px 0;
+}
+
+.db-infoantrian-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.db-infoantrian-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.db-infoantrian-icon {
+    font-size: 20px;
+    flex-shrink: 0;
+}
+
+.icon-infoantrian-dikerjakan {
+    color: #f59e0b;
+}
+
+.icon-infoantrian-selesai {
+    color: #22c55e;
+}
+
+.db-infoantrian-label {
+    font-size: 13px;
+    color: #475569;
+    flex: 1;
+}
+
+.db-infoantrian-angkanya {
+    font-size: 14px;
+    font-weight: 700;
+    color: #1e2535;
+}
+
+/* ── KAS CARD ────────────────────────────────────────────────────────────── */
+.db-balance-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 16px;
+}
+
+.db-balance-amount {
+    font-size: 22px;
+    font-weight: 700;
+    color: #f1f5f9;
+    margin: 0 0 4px;
+}
+
+.db-balance-sub {
+    font-size: 12px;
+    color: #64748b;
+    margin: 0;
+}
+
+.db-currency-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 16px;
+}
+
+.db-currency-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.db-currency-flag {
+    font-size: 20px;
+}
+
+.db-currency-name {
+    font-size: 13px;
+    color: #94a3b8;
+    flex: 1;
+}
+
+.db-currency-val {
+    font-size: 14px;
+    font-weight: 600;
+    color: #f1f5f9;
+}
+
+.db-currency-divider {
+    height: 1px;
+    background: #2a3347;
+}
+
+.db-exchange-btn {
+    width: 100%;
+    padding: 10px;
+    background: #2a3347;
+    border: 1px solid #3a4560;
+    border-radius: 8px;
+    color: #e2e8f0;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    font-family: 'Inter', sans-serif;
+    transition: background 0.2s;
+    margin-bottom: 8px;
+}
+
+.db-exchange-btn:hover {
+    background: #334060;
+}
+
+.db-exchange-note {
+    font-size: 11px;
+    color: #475569;
+    text-align: center;
+    margin: 0;
+}
+
+/* ── STAT CARDS ROW ──────────────────────────────────────────────────────── */
+.db-statcard-owner {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+}
+
+.db-stat-card {
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 18px;
+}
+
+.db-stat-top {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+.db-stat-icon {
+    font-size: 18px;
+    padding: 6px;
+    border-radius: 8px;
+}
+
+.icon-pendapatan-owner {
+    background: #d8e8ff;
+    color: #2b70c4;
+}
+
+.icon-profit {
+    background: #c7ffdd;
+    color: #14532d;
+}
+
+.db-stat-label {
+    font-size: 11px;
+    color: #64748b;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+}
+
+.db-stat-angka {
+    font-size: 20px;
+    font-weight: 700;
+    color: #1e2535;
+    margin: 0 0 6px;
+}
+
+.db-stat-naikatwmines {
+    font-size: 12px;
+    color: #64748b;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+/* === BADGE NAIK/TURUN NYAAAA ====*/
+.db-badge-up {
+    background: #14532d;
+    color: #4ade80;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 2px 7px;
+    border-radius: 6px;
+}
+
+.db-badge-down {
+    background: #3b1f1f;
+    color: #f87171;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 2px 7px;
+    border-radius: 6px;
+}
+
+.db-badge-neutral {
+    background: #1e293b;
+    color: #94a3b8;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 2px 7px;
+    border-radius: 6px;
+}
+
+/* ── CHART CARDS ─────────────────────────────────────────────────────────── */
+.db-chart-card {
+    padding: 18px 20px;
+}
+
+.db-chart-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 14px;
+}
+
+.db-legend {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    font-size: 12px;
+    color: #94a3b8;
+}
+
+.db-legend-dot {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    margin-right: 4px;
+}
+
+.db-legend-dot.green { background: #4ade80; }
+.db-legend-dot.purple { background: #818cf8; }
+
+/* ── BOTTOM ROW ──────────────────────────────────────────────────────────── */
+.db-bottom-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+/* ── INCOME TOP ──────────────────────────────────────────────────────────── */
+.db-income-top {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.db-income-val {
+    font-size: 22px;
+    font-weight: 700;
+    color: #1e2535;
+    margin: 0;
+}
+
+/* ── CUSTOM TOOLTIP ──────────────────────────────────────────────────────── */
+.custom-tooltip {
+    background: #e4f3fc;
+    border: 1px solid #b7ceff;
+    border-radius: 10px;
+    padding: 10px 14px;
+    font-size: 12px;
+}
+
+.tooltip-label {
+    color: #94a3b8;
+    margin: 0 0 6px;
+    font-weight: 600;
+}
+
+.tooltip-new {
+    color: #4ade80;
+    margin: 0 0 4px;
+}
+
+.tooltip-repeat {
+    color: #818cf8;
+    margin: 0;
+}
+
+/* ── RESPONSIVE ──────────────────────────────────────────────────────────── */
+@media (max-width: 1200px) {
+    .db-owner-main {
+        grid-template-columns: 260px 1fr;
+    }
+}
+
+@media (max-width: 900px) {
+    .db-owner-main {
+        grid-template-columns: 1fr;
+    }
+
+    .db-stat-row {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .db-bottom-row {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .db-owner-wrap {
+        padding: 16px;
+    }
+
+    .db-stat-row {
+        grid-template-columns: 1fr;
+    }
+
+    .db-owner-greeting {
+        font-size: 22px;
+    }
+}

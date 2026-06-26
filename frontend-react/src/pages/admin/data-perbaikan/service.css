@@ -1,0 +1,673 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+/* Service.css */
+.service-container {
+    display: flex;
+    /* Membuat Sidebar dan Main Content berjejer ke samping */
+    height: auto;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.mainservice-content {
+    flex: 1;
+    /* Mengambil sisa ruang yang ada */
+    background-color: #eeeff3;
+    margin-left: 260px;
+}
+
+.headerserviceadm-content {
+    padding: 20px 30px 20px 30px;
+}
+
+.headerserviceadm-content h1 {
+    margin-bottom: 5px;
+    letter-spacing: -0.5px;
+    text-align: left;
+    font-size: 26px;
+    font-weight: 600;
+    color: #1e293b;
+    font-family: 'Inter', sans-serif;
+}
+
+.headerserviceadm-content p {
+    font-size: 16px;
+    font-weight: 400;
+    color: #1e293b;
+    font-family: 'Inter', sans-serif;
+    text-align: left;
+}
+
+.data {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    gap: 10px;
+    padding: 0 30px 20px 30px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.data .card-serviceadm {
+    background-color: #fff;
+    position: relative;
+    padding: 10px 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    display: flex;
+    align-items: center;
+    min-width: 0;
+}
+
+.data .card-serviceadm .info-servadm {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+}
+
+.data .card-serviceadm .info-servadm .iconservadm {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 20px;
+    height: 20px;
+    border-radius: 8px;
+    /* Membuat kotak ikon agak rounded */
+    font-size: 24px;
+}
+
+/*UTK ATUR ICON DI CARD NYA YAAA*/
+.icon-menungguadm {
+    background: #cbcbcb;
+    color: #4c515a;
+    padding: 8px;
+    border-radius: 8px;
+}
+
+.icon-disetujuiadm {
+    background: #e0f2fe;
+    color: #0369a1;
+    padding: 8px;
+    border-radius: 8px;
+}
+
+.icon-diprosesadm {
+    background: #e0e7ff;
+    color: #4338ca;
+    padding: 8px;
+    border-radius: 8px;
+}
+
+.icon-selesaiadm {
+    background: #98fcdb;
+    color: #049967;
+    padding: 8px;
+    border-radius: 8px;
+}
+
+.icon-diambiladm {
+    background: #ffeb84;
+    color: #e48704;
+    padding: 8px;
+    border-radius: 8px;
+}
+
+.icon-ditolakadm {
+    background: #fecaca;
+    color: #dc2626;
+    padding: 8px;
+    border-radius: 8px;
+}
+
+.icon-ditugaskanadm {
+    background: #fef3c7;
+    color: #d97706;
+    padding: 8px;
+    border-radius: 8px;
+}
+
+/*KAHIR PENGATURAN ICON NYAAA*/
+
+.title-textservadm {
+    display: flex;
+    color: #1e293b;
+    flex-direction: column;
+    justify-content: center;
+    text-align: left;
+    font-family: 'Inter', sans-serif;
+    line-height: 1;
+}
+
+.title-textservadm p {
+    font-size: 11px;
+    font-weight: 600;
+    color: #6b7280;
+    font-family: 'Inter', sans-serif;
+    margin-bottom: 5px;
+}
+
+.title-textservadm h2 {
+    font-size: 12px;
+    font-weight: 700;
+    color: #1e293b;
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+}
+
+/*=============================
+utk filter
+===============================*/
+.filter-container {
+    padding: 0 30px 0 30px;
+    position: relative;
+    /* Penting agar dropdown nempel ke tombol */
+    display: flex;
+    justify-content: flex-end;
+}
+
+.btn-filterservadm {
+    background-color: #e2e8f0;
+    color: #475569;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 600;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 6px;
+}
+
+.dropdown-filter {
+    position: absolute;
+    top: 45px;
+    /* Jarak dari tombol */
+    right: 0;
+    background: white;
+    border: 1.5px solid #e2e8f0;
+    border-radius: 8px;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    z-index: 100;
+    /* Biar di atas tabel */
+    min-width: 160px;
+    overflow: hidden;
+}
+
+.dropdown-item {
+    padding: 10px 16px;
+    font-size: 14px;
+    color: #475569;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: background 0.2s;
+}
+
+.dropdown-item:hover {
+    background-color: #f8fafc;
+    color: #1e60d5;
+}
+
+.dropdown-item.active {
+    background-color: #eff6ff;
+    color: #1e60d5;
+    font-weight: 600;
+}
+
+.check-icon {
+    font-size: 16px;
+}
+
+/*=========================
+UTK ATUR TABLE NYAAAA
+============================*/
+.table-container-servadm {
+    padding: 10px 30px 0 30px;
+}
+
+.service-table-adm {
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.02);
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+/* Styling Header */
+.service-table-adm thead th {
+    background-color: #e8f3ff;
+    font-size: 12px;
+    color: #1e293b;
+    letter-spacing: 1px;
+    padding: 15px;
+    border-bottom: 2px solid #f1f5f9;
+}
+
+.service-table-adm thead th:nth-child(1) {
+    width: 18%;
+    text-align: center;
+}
+
+.service-table-adm thead th:nth-child(2) {
+    width: 25%;
+    text-align: center;
+}
+
+.service-table-adm thead th:nth-child(3) {
+    width: 27%;
+    text-align: center;
+}
+
+.service-table-adm thead th:nth-child(4) {
+    width: 18%;
+    text-align: center;
+}
+
+.service-table-adm thead th:nth-child(5) {
+    width: 12%;
+    text-align: center;
+}
+
+/* Styling Baris & Sel */
+.service-table-adm tbody td {
+    padding: 15px;
+    border-bottom: 1px solid #f1f5f9;
+    vertical-align: middle;
+    font-size: 11px;
+}
+
+.service-table-adm tbody td:nth-child(1) {
+    text-align: center;
+}
+
+.service-table-adm tbody td:nth-child(2) {
+    text-align: center;
+}
+
+.service-table-adm tbody td:nth-child(3) {
+    text-align: center;
+}
+
+.service-table-adm tbody td:nth-child(4) {
+    text-align: center;
+}
+
+.service-table-adm tbody td:nth-child(5) {
+    text-align: center;
+}
+
+.id-service-servadm {
+    color: #1e60d5;
+    /* Warna biru sesuai gambar */
+    font-weight: 700;
+}
+
+/* Avatar & Info Pelanggan */
+.customer-info-servadm {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.avatar-servadm {
+    width: 35px;
+    height: 35px;
+    background: #f1f5f9;
+    color: #64748b;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    font-size: 12px;
+}
+
+.name-details-servadm {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    line-height: 1.5;
+}
+
+.name-servadm {
+    font-weight: 700;
+    color: #1e293b;
+}
+
+.email-servadm {
+    font-size: 11px;
+    color: #94a3b8;
+}
+
+.issue-text-servadm {
+    text-align: center;
+    color: #1e293b;
+    font-weight: 500;
+    line-height: 1.4;
+    font-size: 12px;
+}
+
+/* Badge Status */
+.badgeservadm {
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+}
+
+.statserv-menunggu {
+    background: #e2e8f0;
+    color: #475569;
+}
+
+/* abu-abu */
+.statserv-disetujui {
+    background: #e0f2fe;
+    color: #0369a1;
+}
+
+.statserv-ditugaskan {
+    background: #fef3c7;
+    color: #d97706;
+}
+
+/* hijau */
+.statserv-diproses {
+    background: #e0e7ff;
+    color: #4338ca;
+}
+
+/* biru-ungu */
+.statserv-selesai {
+    background: #a4face;
+    color: #047857;
+}
+
+/* hijau */
+.statserv-diambil {
+    background: #ffeb84;
+    color: #e48704;
+}
+
+/* kuning */
+.statserv-ditolak {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+/* merah */
+
+/* Tombol Aksi */
+.action-buttons {
+    justify-content: center;
+    display: flex;
+    gap: 10px;
+}
+
+.action-buttons button {
+    background: none;
+    border: none;
+    color: #64748b;
+    cursor: pointer;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    transition: 0.2s;
+}
+
+.action-buttons button:hover {
+    color: #1e60d5;
+}
+
+/*=========================
+UTK YG ATUR2 HALAMANNNN 
+============================*/
+.pagination-container-servadm {
+    padding: 10px 30px 20px 30px;
+}
+
+.pagination-servadm {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    padding: 10px;
+    background-color: #fff;
+    border-top: 1px solid #f1f5f9;
+    border-radius: 12px;
+}
+
+.pagination-info-servadm {
+    font-size: 11px;
+    font-weight: 700;
+    color: #64748b;
+    text-transform: uppercase;
+    margin: 0;
+    line-height: 1;
+    align-self: center;
+}
+
+.pagination-buttons-servadm {
+    display: flex;
+    gap: 8px;
+}
+
+.btn-page-servadm {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #e2e8f0;
+    background: #fff;
+    border-radius: 6px;
+    color: #64748b;
+    cursor: pointer;
+    font-size: 13px;
+    transition: 0.2s;
+}
+
+.btn-page-servadm:disabled {
+    cursor: not-allowed;
+    opacity: 0.5;
+}
+
+.btn-page-servadm.active {
+    background-color: #1e60d5;
+    color: #fff;
+    border-color: #1e60d5;
+    box-shadow: 0 4px 10px rgba(30, 96, 213, 0.3);
+}
+
+/*=============
+UTK POPUP
+======================*/
+
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    /* Background gelap transparan */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+    /* Lebih rendah dari sidebar (1001) */
+}
+
+.modal-content {
+    padding: 25px;
+    border-radius: 12px;
+    width: 700px;
+    max-width: 90vw;
+}
+
+.popupdetail-approvalserviceadm {
+    background: white;
+    padding: 30px;
+    /* Padding ini yang memberi jarak agar konten tidak mepet tombol X */
+    border-radius: 12px;
+    width: 90%;
+    max-width: 600px;
+    position: relative;
+    /* WAJIB: Supaya tombol X 'mengacu' pada kotak ini */
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.popupdetail-approvalserviceadm .btn-close {
+    display: flex;
+    position: absolute;
+    /* Sesuaikan nilai ini agar pas di dalam area padding */
+    top: 20px;
+    right: 20px;
+
+    border: none;
+    align-items: center;
+    justify-content: center;
+    background: #f1f5f9;
+    /* Ganti ke warna terang agar lebih soft di dalam */
+    color: #64748b;
+    border-radius: 50%;
+    /* Buat jadi bulat agar lebih estetik */
+    width: 40px;
+    height: 40px;
+    font-size: 20px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.popupdetail-approvalserviceadm .btn-close:hover {
+    background: #e2e8f0;
+    color: #ef4444;
+    transform: rotate(90deg);
+    /* Animasi putar sedikit pas di-hover */
+}
+
+.popupdetail-approvalserviceadm h3 {
+    font-size: 20px;
+    color: #1e293b;
+    margin-bottom: 20px;
+    font-family: 'Inter', sans-serif;
+}
+
+.popupdetail-approvalserviceadm p {
+    font-size: 16px;
+    color: #1e293b;
+    font-family: 'Inter', sans-serif;
+}
+
+.modal-footer {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+.modal-footer {
+    display: flex;
+    flex-direction: row !important;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+.modal-footer button {
+    width: 50%;
+}
+
+.form-tolakajuan {
+    background: white;
+    padding: 30px;
+    /* Padding ini yang memberi jarak agar konten tidak mepet tombol X */
+    border-radius: 12px;
+    width: 90%;
+    position: relative;
+    /* WAJIB: Supaya tombol X 'mengacu' pada kotak ini */
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.form-tolakajuan h3 {
+    font-size: 20px;
+    color: #1e293b;
+    margin-bottom: 20px;
+    font-family: 'Inter', sans-serif;
+}
+
+.form-tolakajuan textarea {
+    width: 100%;
+    /* Agar otomatis mengisi sisa ruang 290px */
+    padding: 12px 15px;
+    /* Atas-Bawah 12px, Kiri-Kanan 15px */
+    box-sizing: border-box;
+    /* WAJIB: Supaya padding tidak menambah lebar total */
+
+    /* Warna putih keabuan seperti yang kamu mau */
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    color: #1e293b;
+
+    line-height: 1.5;
+    /* Biar teksnya enak dibaca */
+    margin-top: 10px;
+    /* Jarak dari judul/label */
+}
+
+.btn-setuju {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn-tolak {
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.form-tolakajuan button {
+    padding: 5px;
+    font-size: 12px;
+    border-radius: 5px;
+    box-shadow: none;
+    background: none;
+    color: #1e293b;
+    border: 1.5px solid #4c515a;
+}
+
+.form-tolakajuan .btn-confirm-tolak {
+    background-color: #2064d2;
+    color: #fff;
+}
+
+.btn-kembali {
+    background-color: #f1f5f9;
+    color: #475569;
+    border: 1px solid #cbd5e1;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.btn-kembali:hover {
+    background-color: #e2e8f0;
+}

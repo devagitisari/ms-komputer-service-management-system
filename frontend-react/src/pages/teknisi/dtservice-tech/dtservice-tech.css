@@ -1,0 +1,454 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+/* Service.css */
+.servicetech-container {
+    display: flex; /* Membuat Sidebar dan Main Content berjejer ke samping */
+    height: auto;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.service-teknisi-wrapper {
+    flex: 1; /* Mengambil sisa ruang yang ada */
+    background-color: #eeeff3;
+    margin-left: 260px;
+}
+
+.headerservicetech-content {
+    padding: 20px 30px 20px 30px;
+}
+
+.headerservicetech-content h1 {
+    margin-bottom: 5px;
+    letter-spacing: -0.5px;
+    text-align: left;
+    font-size: 26px;
+    font-weight: 600;
+    color: #1e293b;
+    font-family: 'Inter', sans-serif; 
+}
+
+.headerservicetech-content p {
+    font-size: 16px;
+    font-weight: 400;
+    color: #1e293b;
+    font-family: 'Inter', sans-serif;
+    text-align: left;
+}
+
+.data-servicetech {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px; 
+    padding: 0 30px 20px 30px; 
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.data-servicetech .card-servicetech {
+    background-color: #fff;
+    position: relative;
+    padding: 10px 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    display: flex;
+    align-items: center;
+    min-width: 0;
+}
+
+.data-servicetech .card-servicetech .info-servtech {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+}
+
+.data-servicetech .card-servicetech .info-servtech .iconservtech {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    border-radius: 8px; /* Membuat kotak ikon agak rounded */
+    font-size: 24px;
+}
+
+/*UTK ATUR ICON dan BG DI CARD NYA YAAA*/
+.icon-tugas-tech {
+    background: #fff000;
+    color: #f39c12;
+    padding: 8px;
+    border-radius: 8px;
+}
+
+.icon-progress-tech {
+    background: #b5cff9;
+    color: #04275f;
+    padding: 8px;
+    border-radius: 8px;
+}
+
+.icon-diambil-tech {
+    background: #ffeb84;
+    color: #e48704;
+    padding: 8px;
+    border-radius: 8px;
+}
+
+.icon-selesai-tech {
+    background: #98fcdb;
+    color: #049967;
+    padding: 8px;
+    border-radius: 8px;
+}
+/*KAHIR PENGATURAN ICON NYAAA*/
+
+.title-textservtech {
+    display: flex;
+    color: #1e293b;
+    flex-direction: column;
+    justify-content: center;
+    text-align: left;
+    font-family: 'Inter', sans-serif;
+    line-height: 1;
+}
+
+.title-textservtech p {
+    font-size: 12px;
+    font-weight: 600;
+    color: #6b7280;
+    font-family: 'Inter', sans-serif;
+    margin-bottom: 5px;
+}
+
+.title-textservtech h2 {
+    font-size: 14px;
+    font-weight: 700;
+    color: #1e293b;
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+}
+
+/*=============================
+utk filter
+===============================*/
+.filter-container-tech {
+    padding: 0 30px 0 30px;
+    position: relative; /* Penting agar dropdown nempel ke tombol */
+    display: flex;
+    justify-content: flex-end;
+}
+
+.btn-filterservtech {
+    background-color: #e2e8f0;
+    color: #475569;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 600;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 6px;
+}
+
+.dropdown-filter-tech {
+    position: absolute;
+    top: 45px; /* Jarak dari tombol */
+    right: 0;
+    background: white;
+    border: 1.5px solid #e2e8f0;
+    border-radius: 8px;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    z-index: 100; /* Biar di atas tabel */
+    min-width: 160px;
+    overflow: hidden;
+}
+
+.dropdown-item {
+    padding: 10px 16px;
+    font-size: 14px;
+    color: #475569;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: background 0.2s;
+}
+
+.dropdown-item:hover {
+    background-color: #f8fafc;
+    color: #1e60d5;
+}
+
+.dropdown-item.active {
+    background-color: #eff6ff;
+    color: #1e60d5;
+    font-weight: 600;
+}
+
+.check-icon {
+    font-size: 16px;
+}
+
+/*=========================
+UTK ATUR TABLE NYAAAA
+============================*/
+.table-container-servicetech {
+    padding: 10px 30px 20px 30px;
+}
+
+.service-table-tech {
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+/* Styling Header */
+.service-table-tech thead th {
+    background-color: #e8f3ff;
+    font-size: 12px;
+    color: #1e293b;
+    letter-spacing: 1px;
+    padding: 15px;
+    border-bottom: 2px solid #f1f5f9;
+}
+
+/* Styling Baris & Sel */
+.service-table-tech tbody td {
+    padding: 15px;
+    border-bottom: 1px solid #f1f5f9;
+    vertical-align: middle;
+    font-size: 11px;
+}
+.service-table-tech thead th:nth-child(1) {
+    width: 18%;
+    text-align: left;
+    padding-left: 40px;
+}
+
+.service-table-tech thead th:nth-child(2) {
+    width: 25%;
+    text-align: left;
+    padding-left: 30px;
+}
+
+.service-table-tech thead th:nth-child(3) {
+    width: 27%;
+    text-align: center;
+}
+
+.service-table-tech thead th:nth-child(4) {
+    width: 18%;
+    text-align: center;
+}
+
+.service-table-tech thead th:nth-child(5) {
+    width: 12%;
+    text-align: center;
+}
+
+/* BODY */
+.service-table-tech tbody td {
+    padding: 15px;
+    border-bottom: 1px solid #f1f5f9;
+    vertical-align: middle;
+    font-size: 11px;
+}
+
+.service-table-tech tbody td:nth-child(1) {
+    text-align: left;
+    padding-left: 40px;
+}
+
+.service-table-tech tbody td:nth-child(2) {
+    text-align: left;
+    padding-left: 30px;
+    display: flex;
+    align-items: center;
+}
+
+.service-table-tech tbody td:nth-child(3) {
+    text-align: center;
+}
+
+.service-table-tech tbody td:nth-child(4) {
+    text-align: center;
+}
+
+.service-table-tech tbody td:nth-child(5) {
+    text-align: center;
+}
+
+.id-service {
+    color: #1e60d5; /* Warna biru sesuai gambar */
+    font-weight: 700;
+}
+
+/* Avatar & Info Pelanggan */
+.customer-info {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    gap: 12px !important;
+}
+
+.avatar {
+    width: 35px;
+    height: 35px;
+    background: #f1f5f9;
+    color: #64748b;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    font-size: 12px;
+    flex-shrink: 0; 
+}
+
+.name-details {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    line-height: 1.5;
+}
+
+.name {
+    font-weight: 700;
+    color: #1e293b;
+}
+
+.email {
+    font-size: 11px;
+    color: #94a3b8;
+}
+
+.issue-text {
+    text-align: left;
+    color: #1e293b;
+    font-weight: 500;
+    line-height: 1.4;
+    font-size: 12px;
+}
+
+/* Badge Status */
+.badgeservtech {
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+}
+
+.statservtechnician-ditugaskan { background: #fff780 !important; color: #f39c12 !important;} 
+.statservtechnician-diproses { background: #e0e7ff; color: #4338ca; }
+.statservtechnician-selesai { background: #d1fae5; color: #047857; }
+.statservtechnician-diambil { background: #ffeb84; color: #e48704; }
+
+/* Tombol Aksi */
+.action-buttons {
+    justify-content: center;
+    display: flex;
+    gap: 10px;
+}
+
+.action-buttons button {
+    background: none;
+    border: none;
+    color: #64748b;
+    cursor: pointer;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    transition: 0.2s;
+}
+
+.action-buttons button:hover {
+    color: #1e60d5;
+}
+
+/*=========================
+UTK YG ATUR2 HALAMANNNN 
+============================*/
+.pagination-container-tech {
+    padding: 0 30px 20px 30px;
+}
+
+.pagination-servtech {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    padding: 10px;
+    background-color: #fff;
+    border-top: 1px solid #f1f5f9;
+    border-radius: 12px;
+}
+
+.pagination-info {
+    font-size: 11px;
+    font-weight: 700;
+    color: #64748b;
+    text-transform: uppercase;
+    margin: 0;
+    line-height: 1;
+    align-self: center;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.pagination-buttons {
+    display: flex;
+    gap: 8px;
+}
+
+.btn-page {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #e2e8f0;
+    background: #fff;
+    border-radius: 6px;
+    color: #64748b;
+    cursor: pointer;
+    font-size: 13px;
+    transition: 0.2s;
+}
+
+.btn-page:disabled {
+    cursor: not-allowed;
+    opacity: 0.5;
+}
+
+.btn-page.active {
+    background-color: #1e60d5;
+    color: #fff;
+    border-color: #1e60d5;
+    box-shadow: 0 4px 10px rgba(30, 96, 213, 0.3);
+}
+
+/*=== LOADING ===*/
+.loading-text-center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 30px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #64748b;
+    font-family: 'Inter', sans-serif;
+}

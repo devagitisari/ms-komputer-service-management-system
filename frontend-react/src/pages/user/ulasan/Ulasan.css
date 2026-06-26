@@ -1,0 +1,654 @@
+/* filepath: frontend-react/src/pages/user/ulasan/style.css */
+
+/* ===== Base ===== */
+.ulasan {
+  min-height: 100vh;
+  background: #F7F9FB;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+/* ===== Header - TopAppBar ===== */
+.ulasan .header-topappbar {
+  align-self: stretch;
+  background: #F7F9FB;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: flex;
+}
+
+.ulasan .header-topappbar .container {
+  width: 100%;
+  height: 64px;
+  max-width: 1280px;
+  padding-left: 24px;
+  padding-right: 24px;
+  justify-content: flex-start;
+  align-items: center;
+  display: inline-flex;
+}
+
+.ulasan .header-topappbar .button-margin {
+  padding-right: 16px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: inline-flex;
+  text-decoration: none;
+}
+
+.ulasan .header-topappbar .button {
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  cursor: pointer;
+}
+
+.ulasan .header-topappbar .heading-1 {
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: inline-flex;
+}
+
+.ulasan .header-topappbar .beri-ulasan {
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+  color: #0F3883;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 28px;
+  word-wrap: break-word;
+}
+
+/* ===== Main Content ===== */
+.ulasan .main {
+  width: 100%;
+  padding-top: 16px;
+  padding-bottom: 32px;
+  padding-left: 24px;
+  padding-right: 24px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 32px;
+  display: flex;
+  box-sizing: border-box;
+}
+
+/* ===== Progress Indicator ===== */
+.ulasan .progress-indicator {
+  align-self: stretch;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 12px;
+  display: flex;
+}
+
+.ulasan .progress-indicator .container {
+  align-self: stretch;
+  justify-content: space-between;
+  align-items: center;
+  display: inline-flex;
+}
+
+.ulasan .progress-indicator .text {
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: inline-flex;
+}
+
+.ulasan .progress-indicator .step-label {
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+  color: #0060AD;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  line-height: 16px;
+  letter-spacing: 0.60px;
+  word-wrap: break-word;
+}
+
+.ulasan .progress-indicator .step-status {
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+  color: #596064;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 16px;
+  word-wrap: break-word;
+}
+
+.ulasan .progress-indicator .background {
+  align-self: stretch;
+  height: 6px;
+  background: #DCE4E8;
+  overflow: hidden;
+  border-radius: 9999px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  display: flex;
+}
+
+.ulasan .progress-indicator .gradient {
+  align-self: stretch;
+  flex: 1 1 0;
+  background: linear-gradient(179deg, #0060AD 0%, #68ABFF 100%);
+  border-radius: 9999px;
+}
+
+/* ===== Service Summary Card ===== */
+.ulasan .service-summary-card {
+  align-self: stretch;
+  padding: 24px;
+  background: white;
+  border-radius: 12px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: flex;
+  box-shadow: 0px 12px 32px rgba(44, 52, 55, 0.04);
+}
+
+.ulasan .service-summary-card .card-content {
+  align-self: stretch;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 16px;
+  display: inline-flex;
+}
+
+.ulasan .service-summary-card .device-icon {
+  width: 64px;
+  height: 64px;
+  background: #D8E3F8;
+  border-radius: 12px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+
+.ulasan .service-summary-card .service-info {
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 4px;
+  display: inline-flex;
+  flex: 1;
+}
+
+.ulasan .service-summary-card .service-id {
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+  color: #596064;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 16px;
+  word-wrap: break-word;
+}
+
+.ulasan .service-summary-card .device-name {
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+  color: #2C3437;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 25px;
+  word-wrap: break-word;
+}
+
+.ulasan .service-summary-card .service-issue {
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+  color: #596064;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+  word-wrap: break-word;
+}
+
+/* ===== Rating Section ===== */
+.ulasan .rating-section {
+  align-self: stretch;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 8px;
+  display: flex;
+}
+
+.ulasan .rating-section .rating-title {
+  align-self: stretch;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  display: flex;
+  text-align: center;
+}
+
+.ulasan .rating-section .rating-title span {
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+  color: #2C3437;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 28px;
+  word-wrap: break-word;
+}
+
+.ulasan .rating-section .rating-helper {
+  align-self: stretch;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  display: flex;
+  text-align: center;
+}
+
+.ulasan .rating-section .rating-helper span {
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+  color: #596064;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+  word-wrap: break-word;
+}
+
+.ulasan .rating-section .stars-container {
+  align-self: stretch;
+  padding-top: 16px;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 12px;
+  display: inline-flex;
+}
+
+.ulasan .rating-section .star-button {
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  display: inline-flex;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+.ulasan .rating-section .star-button .star-icon {
+  width: 30px;
+  height: 29px;
+  color: #DCE4E8;
+  transition: color 0.2s ease;
+}
+
+.ulasan .rating-section .star-button.active .star-icon {
+  color: #0060AD;
+  fill: #0060AD;
+}
+
+.ulasan .rating-section .star-button:hover .star-icon {
+  color: #0060AD;
+}
+
+/* ===== Feedback Form ===== */
+.ulasan .feedback-form {
+  align-self: stretch;
+  padding-top: 8px;
+  padding-bottom: 16px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 24px;
+  display: flex;
+}
+
+.ulasan .feedback-form .error-message {
+  color: #e53e3e;
+  font-size: 13px;
+  margin: 0;
+}
+
+.ulasan .feedback-form .form-group {
+  align-self: stretch;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-end;
+  gap: 8px;
+  display: flex;
+}
+
+.ulasan .feedback-form .label {
+  align-self: stretch;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: flex;
+  color: #2C3437;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+}
+
+.ulasan .feedback-form .textarea {
+  align-self: stretch;
+  padding-top: 16px;
+  padding-bottom: 88px;
+  padding-left: 16px;
+  padding-right: 16px;
+  background: #E3E9ED;
+  overflow: hidden;
+  border-radius: 12px;
+  justify-content: center;
+  align-items: flex-start;
+  display: inline-flex;
+  border: none;
+  font-family: inherit;
+  font-size: 16px;
+  color: #2C3437;
+  resize: none;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.ulasan .rating-section .star-button .star-icon.empty {
+  fill: none;
+  stroke: #012333;
+  stroke-width: 20;
+}
+
+.ulasan .feedback-form .textarea:focus {
+  outline: none;
+  background: #D8E3F8;
+}
+
+.ulasan .feedback-form .textarea::placeholder {
+  color: rgba(89, 96, 100, 0.50);
+}
+
+/* ===== Submit Button ===== */
+.ulasan .feedback-form .submit-button {
+  align-self: stretch;
+  padding-top: 16px;
+  padding-bottom: 16px;
+  position: relative;
+  background: linear-gradient(90deg, #041A53 0%, #0059FF 100%);
+  border-radius: 12px;
+  justify-content: center;
+  align-items: center;
+  display: inline-flex;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0px 4px 6px -4px rgba(0, 96, 173, 0.20), 0px 10px 15px -3px rgba(0, 96, 173, 0.20);
+  transition: opacity 0.2s ease;
+}
+
+.ulasan .feedback-form .submit-button:hover {
+  opacity: 0.9;
+}
+
+.ulasan .feedback-form .submit-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.ulasan .feedback-form .submit-button span {
+  text-align: center;
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+  color: #F8F8FF;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 24px;
+  word-wrap: break-word;
+}
+
+/* ===== Loading ===== */
+.ulasan .loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  color: #596064;
+  font-size: 14px;
+}
+
+/* ===== Success Section ===== */
+.ulasan .success-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 24px;
+  text-align: center;
+  background: linear-gradient(135deg, #F7F9FB 0%, #E8F4F8 100%);
+}
+
+/* Success Animation */
+.ulasan .success-animation {
+  margin-bottom: 32px;
+  animation: scaleIn 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+@keyframes scaleIn {
+  0% {
+    transform: scale(0);
+    opacity: 0;
+  }
+
+  50% {
+    transform: scale(1.1);
+  }
+
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.ulasan .success-checkmark {
+  width: 120px;
+  height: 120px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.ulasan .already-reviewed-icon {
+  width: 120px;
+  height: 120px;
+  margin: 0 auto;
+  position: relative;
+  animation: fadeIn 0.6s ease;
+}
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 1;
+  }
+}
+
+.ulasan .checkmark {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  display: block;
+  stroke-width: 3;
+  stroke: #fff;
+  stroke-miterlimit: 10;
+  box-shadow: 0 10px 40px rgba(0, 96, 173, 0.2);
+}
+
+.ulasan .checkmark-circle {
+  stroke-dasharray: 166;
+  stroke-dashoffset: 166;
+  stroke-width: 3;
+  stroke-miterlimit: 10;
+  stroke: #0060AD;
+  fill: #D8E3F8;
+  animation: stroke 0.6s cubic-bezier(0.65, 0, 0.45, 1) forwards;
+}
+
+.ulasan .checkmark-check {
+  transform-origin: 50% 50%;
+  stroke-dasharray: 48;
+  stroke-dashoffset: 48;
+  stroke: #0060AD;
+  stroke-width: 3;
+  animation: stroke 0.3s cubic-bezier(0.65, 0, 0.45, 1) 0.4s forwards;
+}
+
+@keyframes stroke {
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+/* Success Text */
+.ulasan .success-title {
+  color: #0F3883;
+  font-size: 28px;
+  font-weight: 700;
+  margin: 0 0 16px;
+  line-height: 1.3;
+  animation: fadeInUp 0.6s ease 0.3s both;
+}
+
+.ulasan .success-message {
+  color: #596064;
+  font-size: 16px;
+  line-height: 24px;
+  margin: 0 0 40px;
+  max-width: 400px;
+  animation: fadeInUp 0.6s ease 0.4s both;
+}
+
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Success Actions */
+.ulasan .success-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  max-width: calc(100% - 48px);
+  padding: 0;
+  margin: 0 24px;
+  animation: fadeInUp 0.6s ease 0.5s both;
+  box-sizing: border-box;
+}
+
+/* Responsive: Desktop */
+@media (min-width: 768px) {
+  .ulasan .success-actions {
+    max-width: 420px;
+    margin: 0 auto;
+  }
+}
+
+.ulasan .success-section .btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 16px 32px;
+  background: linear-gradient(90deg, #041A53 0%, #0059FF 100%);
+  color: #F8F8FF;
+  border-radius: 12px;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 24px;
+  box-shadow: 0px 4px 6px -4px rgba(0, 96, 173, 0.20), 0px 10px 15px -3px rgba(0, 96, 173, 0.20);
+  transition: all 0.3s ease;
+  box-sizing: border-box;
+}
+
+.ulasan .success-section .btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0px 6px 12px -4px rgba(0, 96, 173, 0.30), 0px 15px 25px -3px rgba(0, 96, 173, 0.30);
+}
+
+/* ===== Service Details Container ===== */
+.service-details-container {
+  background: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+  padding: 16px;
+  margin: 16px 24px;
+  display: flex;
+  flex-direction: column;
+}
+
+.service-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.service-icon {
+  width: 48px;
+  height: 48px;
+  background: #e6f7ff;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 16px;
+}
+
+.device-icon {
+  font-size: 24px;
+  color: #007bff;
+}
+
+.service-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.service-id {
+  font-size: 14px;
+  color: #6c757d;
+  margin: 0;
+}
+
+.service-name {
+  font-size: 16px;
+  font-weight: bold;
+  margin: 4px 0;
+}
+
+.service-issue {
+  font-size: 14px;
+  color: #dc3545;
+  margin: 0;
+}

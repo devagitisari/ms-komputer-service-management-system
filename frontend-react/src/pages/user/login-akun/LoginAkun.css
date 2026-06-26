@@ -1,0 +1,218 @@
+.login {
+  min-height: 100dvh;
+  background-color: #ffffff;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 24px 16px;
+  box-sizing: border-box;
+}
+
+.login .main {
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* ── Hero ── */
+.login .hero-section {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.login .text-wrapper-2 {
+  color: #2c3437;
+  font-family: "Manrope", sans-serif;
+  font-size: 30px;
+  font-weight: 800;
+  letter-spacing: 0px;
+  line-height: 36px;
+  margin: 0;
+}
+
+.login .p {
+  color: #596064;
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 22px;
+  margin: 0;
+}
+
+/* ── Form card ── */
+.login .interactive-form {
+  background-color: #f0f4f7;
+  border-radius: 16px;
+  padding: 32px 10px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.login .form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* ── Field ── */
+.login .field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.login .text-wrapper-3 {
+  color: #596064;
+  font-family: "Inter", sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+}
+
+.login .input {
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 8px 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.login .container-5 {
+  flex: 1;
+  background: none;
+  border: none;
+  outline: none;
+  color: #2c3437;
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: normal;
+  min-width: 0;
+}
+
+.login .container-5::placeholder {
+  color: #acb3b7;
+}
+
+.login .eye-toggle {
+  cursor: pointer;
+  color: #acb3b7;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  font-size: 18px;
+}
+
+.login .eye-toggle:hover {
+  color: #596064;
+}
+
+/* ── Submit button ── */
+.login .button {
+  all: unset;
+  box-sizing: border-box;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  border-radius: 12px;
+  background: linear-gradient(175deg, rgba(4, 26, 83, 1) 0%, rgba(0, 89, 255, 1) 100%);
+  cursor: pointer;
+  position: relative;
+  transition: opacity 0.2s;
+}
+
+.login .button:hover {
+  opacity: 0.9;
+}
+
+.login .button:active {
+  opacity: 0.8;
+}
+
+.login .button-shadow {
+  position: absolute;
+  inset: 0;
+  border-radius: 12px;
+  box-shadow:
+    0px 4px 6px -4px rgba(0, 0, 0, 0.1),
+    0px 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+.login .text-wrapper-5 {
+  color: #f8f8ff;
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+  position: relative;
+}
+
+/* ── Belum punya akun ── */
+.login .daftar-link {
+  text-align: center;
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  color: #596064;
+}
+
+.login .daftar-link a {
+  color: rgba(0, 89, 255, 1);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.login .daftar-link a:hover {
+  text-decoration: underline;
+}
+
+.login .text-wrapper-2,
+.login .p,
+.login .text-wrapper-3 {
+  text-align: left;
+}
+
+.login .button-google {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  height: 56px;
+
+  border-radius: 12px;
+  border: 1px solid #d2d2d2;
+
+  background: linear-gradient(180deg, #ffffff 0%, #f5f7fa 100%);
+  /* 🔥 subtle */
+
+  cursor: pointer;
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+
+  transition: all 0.2s ease;
+}
+
+.login .button-google:hover {
+  background: linear-gradient(180deg, #ffffff 5%, #eef2f7 100%);
+}
+
+.login .google-text {
+  display: inline-block;
+  color: #000;
+  white-space: nowrap;
+}
+
+.login .button-google span {
+  display: inline-block;
+}

@@ -1,0 +1,134 @@
+.wireframe {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+    background: #ffffff;
+}
+
+/* navbar */
+.frame {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 16px;
+    height: 64px;
+    background: #ffffff;
+    border-bottom: 1px solid #ddd;
+    transition: box-shadow 0.3s ease;
+}
+
+.frame.active {
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+/* hamburger */
+.quill-hamburger {
+    font-size: 22px;
+    cursor: pointer;
+    color: #030923;
+}
+
+/* menu FULL WIDTH */
+.menu-full {
+    position: absolute;
+    top: 64px;
+    left: 0;
+    width: 100%;
+
+    background: #ffffff;
+    display: flex;
+    flex-direction: column;
+
+    opacity: 0;
+    transform: translateY(-20px);
+    /* lebih jauh = lebih smooth */
+    transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+    pointer-events: none;
+
+    transition: all 0.3s ease;
+    z-index: 999;
+    border-top: 1px solid #e5e7eb;
+}
+
+/* saat open */
+.menu-full.open {
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+}
+
+/* item menu */
+.menu-full p {
+    margin: 0;
+    padding: 10px 16px;
+    border-bottom: 1px solid #bfcdf5;
+    cursor: pointer;
+    font-weight: 500;
+    font-size: 14px;
+    color: #1e3a8a;
+    transition: all 0.2s ease;
+}
+
+.menu-full p:hover {
+    background: #F0F9FF;
+    color: #0284C7;
+    padding-left: 20px;
+}
+
+.menu-full p.active {
+    background: linear-gradient(90deg, #0060AD, #0080FF);
+    color: white;
+    font-weight: 700;
+    border-left: 4px solid #003B8B;
+}
+
+.menu-full p.active:hover {
+    background: linear-gradient(90deg, #003B8B, #0060AD);
+    padding-left: 16px;
+}
+
+.text-wrapper {
+    font-weight: 600;
+    font-size: 18px;
+    font-family: "Inter";
+
+    background: linear-gradient(90deg, #2E2E2E 25%, #0059FF 100%);
+
+    background-clip: text;
+    -webkit-background-clip: text;
+
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+}
+
+.overlay {
+    position: fixed;
+    inset: 64px 0 0 0;
+
+    background: rgba(0, 0, 0, 0.4);
+
+    opacity: 0;
+    pointer-events: none;
+
+    transition: opacity 0.3s ease;
+    z-index: 998;
+}
+
+.overlay.show {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.logo {
+    height: 30px;
+    width: auto;
+    /* biar proporsional */
+    object-fit: contain;
+}

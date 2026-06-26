@@ -1,0 +1,510 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+/*LODING STATE*/
+.loading-state {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 30px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #64748b;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Dashboard.css */
+.container-dashboard-teknisi {
+    display: flex;
+    /* Membuat Sidebar dan Main Content berjejer ke samping */
+    height: auto;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.dashboardtech-wrapper {
+    flex: 1;
+    /* Mengambil sisa ruang yang ada */
+    background-color: #eeeff3;
+    margin-left: 260px;
+}
+
+/* Container utama (opsional, untuk padding saja) */
+.headerdashboard-teknisi {
+    padding: 20px 30px 20px 30px;
+}
+
+/* Judul tetap di atas karena h1 adalah elemen blok */
+.headerdashboard-teknisi h1 {
+    margin-bottom: 5px;
+    letter-spacing: -0.5px;
+    text-align: left;
+    font-size: 26px;
+    font-weight: 600;
+    color: #1e293b;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Pembungkus yang kita buat jadi Flexbox */
+.text-tgl-tech {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    color: #1e293b;
+}
+
+.text-tgl-tech p {
+    font-size: 16px;
+    font-weight: 400;
+    font-family: 'Inter', sans-serif;
+}
+
+.tgl-tech {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    background: #fff;
+    padding: 6px 12px;
+    border-radius: 8px;
+}
+
+.statictic-dashboardtech {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 25px;
+    padding: 0 30px 20px 30px;
+    width: 100%;
+    align-items: start;
+    box-sizing: border-box;
+}
+
+.statictic-dashboardtech .carddb-tech {
+    background-color: #fff;
+    position: relative;
+    padding: 10px 15px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    height: 135px;
+    min-height: auto;
+    justify-content: space-between;
+    min-width: 0;
+}
+
+/*INI UTK ATUR BORDER-BOTTOM CARD NYAAAAA*/
+.pending-service {
+    border-bottom: 4px solid #f39c12;
+}
+
+.in-progress {
+    border-bottom: 4px solid #3b82f6;
+}
+
+.ulasan {
+    border-bottom: 4px solid #15baa2;
+}
+
+/*AKHIR SETTINGAN BORDER-BOTTOM*/
+
+.title-icon-stattech {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    justify-content: center;
+    width: 100%;
+}
+
+.title-icon-stattech p {
+    font-size: 12px;
+    color: #1e293b;
+    font-weight: 700;
+    margin: 0;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.title-icon-stattech .icon {
+    font-size: 24px;
+    color: #ffffff;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+/*INI UTK ATUR BG ICON NYAAAAA*/
+.icon-pendserv {
+    background-color: #f39c12;
+    border-radius: 8px;
+    padding: 4px;
+}
+
+.icon-inprogress {
+    background-color: #3b82f6;
+    border-radius: 8px;
+    padding: 4px;
+}
+
+.icon-ulasan-tech {
+    background-color: #15baa2;
+    border-radius: 8px;
+    padding: 4px;
+}
+
+/*AKHIR SETTINGAN BG*/
+
+.info-statistic-tech h2 {
+    font-size: 28px;
+    color: #1e293b;
+    font-weight: 700;
+    margin-top: 10px;
+    margin-bottom: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/*=========================================*/
+
+/* Sub-info di bawah h2 pada card statistik */
+.card-subinfo-divider {
+    width: 100%;
+    height: 1px;
+    background-color: #d6d9dd;
+    margin: 5px 0 8px;
+}
+
+.card-subinfo-list {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    width: 100%;
+}
+
+.card-subinfo-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.card-subinfo-label {
+    font-size: 11px;
+    color: #64748b;
+    font-weight: 500;
+}
+
+.card-subinfo-value {
+    font-size: 12px;
+    color: #1e293b;
+    font-weight: 700;
+}
+
+/*=========================================*/
+
+.serv-pending-jdwalmaintenance {
+    display: flex;
+    gap: 25px;
+    padding: 20px 30px;
+    align-items: flex-start;
+}
+
+/*ATUR TABEL DAFTAR SERVICE YG PNDING*/
+.table-container-tech {
+    flex: 2;
+    /* Mengambil ruang lebih besar */
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.section-header-tech h3 {
+    color: #2c3e50;
+    font-size: 18px;
+}
+
+.tech-table-servpending {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+.tech-table-servpending th {
+    padding: 12px;
+    border-bottom: 2px solid #f4f4f4;
+    color: #7f8c8d;
+    font-size: 12px;
+    font-weight: 600;
+    text-align: center; 
+}
+
+.tech-table-servpending td {
+    padding: 15px 12px;
+    border-bottom: 1px solid #f9f9f9;
+    vertical-align: middle;
+    text-align: center; 
+    font-size: 11px;
+}
+
+/*INI UTK ATUR LEBAR KOLOM*/
+
+/*bgian kode service*/
+.tech-table-servpending th:nth-child(1),
+.tech-table-servpending td:nth-child(1) {
+    width: 25%;
+}
+
+/*bgian nama*/
+.tech-table-servpending th:nth-child(2),
+.tech-table-servpending td:nth-child(2) {
+    width: 25%;
+}
+
+/*bgian device*/
+.tech-table-servpending th:nth-child(3),
+.tech-table-servpending td:nth-child(3) {
+    width: 15%;
+    text-align: center;
+}
+
+/*bgian keluhan*/
+.tech-table-servpending th:nth-child(4),
+.tech-table-servpending td:nth-child(4) {
+    width: 20%;
+}
+
+/*bgian aksi*/
+.tech-table-servpending th:nth-child(5),
+.tech-table-servpending td:nth-child(5) {
+    width: 15%;
+    text-align: center;
+}
+
+.tech-table-servpending td:last-child {
+    text-align: center;
+}
+
+.badge-id {
+    background: #eef2f7;
+    padding: 4px 8px;
+    border-radius: 6px;
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+.device-info {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    gap: 4px;
+}
+
+.device-info strong {
+    display: block;
+    font-size: 12px;
+    color: #2c3e50;
+    margin: 0;
+}
+
+.device-info span {
+    font-size: 11px;
+    color: #95a5a6;
+    margin: 0;
+}
+
+.btn-kerjakan {
+    background: #3498db;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 600;
+    transition: background 0.2s;
+}
+
+.btn-kerjakan:hover:not(:disabled) {
+    background: #2176ae;
+}
+
+.btn-kerjakan:disabled {
+    background: #93c5fd;
+    cursor: not-allowed;
+}
+
+/* UTK DAFTAR JADWAL KUNJUNGAN MAINTENANCE */
+.maintenance-container-tech {
+    flex: 1;
+    /* Lebih kecil dibanding tabel */
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.maintenance-container-tech h3 {
+    margin-bottom: 5px;
+}
+
+.maintenance-container-tech p {
+    font-size: 12px;
+    color: #95a5a6;
+    margin-bottom: 20px;
+}
+
+.maintenance-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 14px;
+    background: #f8f9fa;
+    border-radius: 10px;
+    margin-bottom: 12px;
+    border-left: 4px solid #3498db;
+}
+
+.maintenance-card .mnt-icon {
+    font-size: 22px;
+    color: #3498db;
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+.mnt-info {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    flex: 1;
+    min-width: 0;
+}
+
+.mnt-info strong {
+    display: block;
+    font-size: 13px;
+    font-weight: 700;
+    color: #1e293b;
+    word-break: break-word;
+}
+
+.mnt-tanggal {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    color: #3498db;
+}
+
+.mnt-instansi {
+    display: block;
+    font-size: 12px;
+    color: #475569;
+    word-break: break-word;
+}
+
+.mnt-device {
+    display: block;
+    font-size: 11px;
+    color: #94a3b8;
+    margin-top: 2px;
+}
+
+.mnt-empty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    padding: 24px 0;
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+.mnt-icon-empty {
+    font-size: 32px;
+    color: #cbd5e1;
+}
+
+/* ── RANKING CARD ─────────────────────────────────────────────────────────── */
+.ranking-tech {
+    border-bottom: 4px solid #8b5cf6;
+}
+
+.icon-ranking {
+    background-color: #8b5cf6;
+    border-radius: 8px;
+    padding: 4px;
+}
+
+.ranking-body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    padding-top: 8px;
+}
+
+/* Baris #posisi dari total */
+.ranking-posisi {
+    display: flex;
+    align-items: baseline;
+    gap: 3px;
+    line-height: 1;
+}
+
+.ranking-hash {
+    font-size: 16px;
+    font-weight: 700;
+    color: #8b5cf6;
+}
+
+.ranking-angka {
+    font-size: 36px;
+    font-weight: 800;
+    color: #1e293b;
+    line-height: 1;
+}
+
+.ranking-dari {
+    font-size: 12px;
+    color: #94a3b8;
+    font-weight: 500;
+    margin-left: 2px;
+}
+
+/* Baris bintang + rating */
+.ranking-rating {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 15px;
+    font-weight: 700;
+    color: #f59e0b;
+}
+
+.ranking-star {
+    font-size: 17px;
+    color: #f59e0b;
+}
+
+/* Label motivasi */
+.ranking-label {
+    font-size: 11px;
+    font-weight: 600;
+    color: #8b5cf6;
+    background: #f5f3ff;
+    padding: 4px 12px;
+    border-radius: 999px;
+    margin: 2px 0 0;
+    text-align: center;
+    white-space: nowrap;
+}

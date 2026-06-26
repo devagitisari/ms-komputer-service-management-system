@@ -1,0 +1,171 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+.login-container-owner,
+.login-container-owner input,
+.login-container-owner button {
+    font-family: 'Inter', sans-serif;
+}
+
+/* Container Utama */
+.login-container-owner {
+    display: flex;
+    height: 100vh;
+    width: 100%;
+}
+
+/* Bagian Kiri */
+.login-left-owner {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: white;
+}
+
+.form-box-owner {
+    width: 80%;
+    max-width: 400px;
+    text-align: center;
+}
+
+.login-left-owner .form-box-owner h1 {
+    color: #0f172a;
+    font-size: 32px;
+    font-weight: 600;
+    font-family: 'Inter', sans-serif;
+}
+
+.login-left-owner .form-box-owner p {
+    margin-bottom: 20px;
+    color: #0f172a;
+    font-size: 14px;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Bagian Kanan */
+.login-right-owner {
+    flex: 1;
+    position: relative;
+    overflow: hidden;
+}
+
+.bg-img-owner {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Efek Gradasi Hitam pada Gambar */
+.overlay-gradient-owner {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.1), rgba(0,0,0,0.8));
+    z-index: 1;
+}
+
+.logo-overlay-owner {
+    position: absolute;
+    bottom: 10%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 400px;
+    z-index: 2;
+}
+
+.input-group-loginowner {
+    position: relative;
+    margin-bottom: 10px;
+}
+
+.input-group-loginowner label {
+    display: block;
+    text-align: left;
+    margin-bottom: 0;
+    font-size: 14px;
+    font-weight: 500;
+    color: #2d2d2d;
+}
+
+.password-wrapper-loginowner {
+    width: 100%;
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.input-group-loginowner input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    box-sizing: border-box;
+    background-color: #fff;
+    color: #333;
+}
+
+/* Hide native password reveal icons */
+.input-group-loginowner input[type="password"]::-ms-reveal,
+.input-group-loginowner input[type="password"]::-webkit-reveal {
+    display: none;
+}
+
+.password-wrapper-loginowner input {
+    padding-right: 45px;
+}
+
+.eye-icon-owner {
+    position: absolute;
+    right: 10px;
+    cursor: pointer;
+    color: #666;
+    display: flex;
+    align-items: center;
+}
+
+.extra-options-loginowner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.extra-options-loginowner label {
+    display: flex;
+    align-items: center;
+    font-size: 12px;
+}
+
+.extra-options-loginowner input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    margin-right: 8px;
+    cursor: pointer;
+}
+
+.extra-options-loginowner a {
+    color: #0f172a;
+    text-decoration: none;
+    font-size: 12px;
+}
+
+.login-btn-owner {
+    width: 100%;
+    padding: 12px;
+    background-color: #0f172a;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    margin-top: 20px;
+    cursor: pointer;
+}

@@ -1,0 +1,364 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+.laporan-adm-container {
+    display: flex;
+    height: auto !important;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', sans-serif;
+}
+
+.laporan-adm-wrapper {
+    flex: 1;
+    background-color: #eeeff3;
+    margin-left: 260px;
+    /* PERSIS SAMA DENGAN DATA PELANGGAN */
+}
+
+/* HEADER SECTION */
+.laporan-header-content {
+    padding: 20px 30px 20px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.laporan-header-content h1 {
+    margin-bottom: 5px;
+    letter-spacing: -0.5px;
+    font-size: 26px;
+    font-weight: 600;
+    color: #1e293b;
+}
+
+.laporan-header-content p {
+    font-size: 16px;
+    font-weight: 400;
+    color: #1e293b;
+}
+
+/* FILTER BOX */
+.date-filter-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: white;
+    padding: 10px 15px;
+    border-radius: 12px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.date-filter-box input {
+    border: 1px solid #e2e8f0;
+    padding: 6px 10px;
+    border-radius: 8px;
+    font-size: 13px;
+}
+
+.date-filter-box .dash {
+    color: #94a3b8;
+    font-weight: 600;
+}
+
+.btn-terapkan-filter {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn-terapkan-filter:hover {
+    background: #1d4ed8;
+    box-shadow: 0 2px 8px rgba(37, 99, 235, 0.2);
+}
+
+.btn-reset-filter {
+    background: #f1f5f9;
+    color: #475569;
+    border: 1px solid #e2e8f0;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn-reset-filter:hover {
+    background: #e2e8f0;
+    color: #1e293b;
+}
+
+/* STATS GRID */
+.laporan-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding: 0 30px 20px 30px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.stat-card-adm {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+}
+
+.stat-card-adm h2 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #1e293b;
+    margin: 10px 0 0 0;
+}
+
+.label-adm {
+    font-size: 12px;
+    font-weight: 700;
+    color: #64748b;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.growth-adm {
+    font-size: 12px;
+    color: #16a34a;
+    margin-top: 6px;
+    font-weight: 500;
+}
+
+.highlight-adm {
+    background: #2563eb;
+    color: white;
+}
+
+.highlight-adm h2,
+.highlight-adm .label-adm,
+.highlight-adm .info-adm {
+    color: white;
+}
+
+/* TABLE SECTION */
+.laporan-table-container {
+    padding: 10px 30px 20px 30px;
+}
+
+.laporan-table-card {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.02);
+    overflow: hidden;
+}
+
+.table-header-adm {
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.table-header-adm h3 {
+    font-size: 16px;
+    font-weight: 600;
+    color: #1e293b;
+}
+
+.table-header-adm p {
+    font-size: 12px;
+    color: #94a3b8;
+}
+
+.laporan-main-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.laporan-main-table thead th {
+    background-color: #e8f3ff;
+    /* BIRU MUDA IDENTIK DATA PELANGGAN */
+    padding: 15px;
+    font-size: 12px;
+    color: #1e293b;
+    text-align: center;
+    border-bottom: 2px solid #f1f5f9;
+}
+
+.laporan-main-table tbody td {
+    padding: 15px;
+    font-size: 11px;
+    text-align: center;
+    border-bottom: 1px solid #f1f5f9;
+    color: #475569;
+}
+
+.id-link {
+    color: #2563eb;
+    font-weight: 700;
+}
+
+/* BADGE */
+.table-actions-adm {
+    display: flex;
+    gap: 12px;
+}
+
+.btn-pdf-adm,
+.btn-excel-adm {
+    padding: 10px 18px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.btn-pdf-adm {
+    background: #f1f5f9;
+    color: #475569;
+    border: 1px solid #e2e8f0;
+}
+
+.btn-pdf-adm:hover {
+    background: #e2e8f0;
+    color: #1e293b;
+}
+
+.btn-excel-adm {
+    background: #16a34a;
+    color: white;
+}
+
+.btn-excel-adm:hover {
+    background: #15803d;
+    box-shadow: 0 4px 12px rgba(22, 163, 74, 0.2);
+}
+
+.badge-laporan {
+    padding: 4px 12px;
+    border-radius: 999px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.success {
+    background: #dcfce7;
+    color: #16a34a;
+}
+
+.picked-up {
+    background: #e0f2fe;
+    color: #0284c7;
+}
+
+.process {
+    background: #dbeafe;
+    color: #2563eb;
+}
+
+.badge.rejected {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+/* Additional Styles */
+.error-message {
+    background: #fee2e2;
+    color: #dc2626;
+    padding: 12px 16px;
+    margin: 16px;
+    border-radius: 8px;
+    font-size: 13px;
+    border-left: 4px solid #dc2626;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+.jenis-layanan {
+    text-transform: capitalize;
+}
+
+.biaya {
+    font-weight: 600;
+    color: #1e293b;
+}
+
+/* PAGINATION */
+.pagination-wrapper {
+    padding: 0 30px 20px;
+}
+
+.pagination-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 16px;
+    background: #fff;
+    border-top: 1px solid #f1f5f9;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #64748b;
+}
+
+.pagination-controls {
+    display: flex;
+    gap: 6px;
+}
+
+.page-btn {
+    min-width: 36px;
+    height: 36px;
+    border: 1px solid #e2e8f0;
+    background: #fff;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    font-size: 13px;
+    color: #475569;
+}
+
+.page-btn:hover:not(:disabled) {
+    background: #f8fafc;
+}
+
+.page-btn.active {
+    background: #2563eb;
+    color: white;
+    border-color: #2563eb;
+}
+
+.page-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+@media (max-width: 1024px) {
+    .laporan-adm-wrapper {
+        margin-left: 0;
+    }
+
+    .laporan-stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .laporan-header-content {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+}

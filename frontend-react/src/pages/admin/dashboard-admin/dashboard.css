@@ -1,0 +1,257 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+/* Dashboard.css */
+.dashboard-container {
+    display: flex;
+    /* Membuat Sidebar dan Main Content berjejer ke samping */
+    height: auto;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.dashboardadm-content {
+    flex: 1;
+    /* Mengambil sisa ruang yang ada */
+    background-color: #eeeff3;
+    margin-left: 260px;
+}
+
+/* Container utama (opsional, untuk padding saja) */
+.headerdashboard-content {
+    padding: 20px 30px 20px 30px;
+}
+
+/* Judul tetap di atas karena h1 adalah elemen blok */
+.headerdashboard-content h1 {
+    margin-bottom: 5px;
+    letter-spacing: -0.5px;
+    text-align: left;
+    font-size: 26px;
+    font-weight: 600;
+    color: #1e293b;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Pembungkus yang kita buat jadi Flexbox */
+.text-tgl {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    /* Lempar deskripsi ke kiri, tanggal ke kanan */
+    align-items: center;
+    /* Supaya sejajar secara vertikal */
+    width: 100%;
+    /* Pastikan memenuhi lebar dashboard */
+    color: #1e293b;
+}
+
+.text-tgl p {
+    font-size: 16px;
+    font-weight: 400;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Styling tambahan untuk ikon dan teks tanggal agar rapi */
+.tgl {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    background: #fff;
+    padding: 6px 12px;
+    border-radius: 8px;
+}
+
+.statistik-dashboardadm {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    padding: 0 30px 20px 30px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.statistik-dashboardadm .card-dbadm {
+    background-color: #fff;
+    position: relative;
+    padding: 20px 15px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-width: 0;
+}
+
+/*INI UTK ATUR BORDER-BOTTOM CARD NYAAAAA*/
+.total-service {
+    border-bottom: 4px solid #ad5dc6;
+}
+
+.pendapatan {
+    border-bottom: 4px solid #3b82f6;
+}
+
+.serv-pend {
+    border-bottom: 4px solid #f59e0b;
+}
+
+.serv-selesai {
+    border-bottom: 4px solid #10b981;
+}
+
+/*AKHIR SETTINGAN BORDER-BOTTOM*/
+
+.title-icon {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    justify-content: center;
+    width: 100%;
+}
+
+.title-icon p {
+    font-size: 10px;
+    color: #1e293b;
+    font-weight: 700;
+    margin: 0;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.title-icon .icon {
+    font-size: 24px;
+    color: #ffffff;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+/*INI UTK ATUR BG ICON NYAAAAA*/
+.icon-toser {
+    background-color: #ad5dc6;
+    border-radius: 8px;
+    padding: 4px;
+}
+
+.icon-pendapatan {
+    background-color: #3b82f6;
+    border-radius: 8px;
+    padding: 4px;
+}
+
+.icon-servpend {
+    background-color: #f59e0b;
+    border-radius: 8px;
+    padding: 4px;
+}
+
+.icon-servsel {
+    background-color: #10b981;
+    border-radius: 8px;
+    padding: 4px;
+}
+
+/*AKHIR SETTINGAN BG*/
+
+.info-stat h2 {
+    font-size: 28px;
+    color: #1e293b;
+    font-weight: 700;
+    margin-top: 10px;
+    margin-bottom: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.row-badge {
+    display: flex;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.badge {
+    border-radius: 4px;
+    font-size: 8px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    background: #f1f5f9;
+    color: #64748b;
+}
+
+.badge.urgent {
+    background: #fee2e2;
+    color: #ef4444;
+}
+
+.badge.normal {
+    background: #f1f5f9;
+    color: #64748b;
+}
+
+/*===========================================*/
+
+.charts-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-top: 30px;
+    padding: 0 30px 20px 30px;
+}
+
+.chart-card {
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    border: 1px solid #e2e8f0;
+    transition: all 0.3s ease;
+}
+
+.chart-card:hover {
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.chart-card h3 {
+    margin: 0 0 8px 0;
+    font-size: 16px;
+    font-weight: 700;
+    color: #1e293b;
+    letter-spacing: -0.5px;
+}
+
+.chart-sub {
+    font-size: 13px;
+    color: #94a3b8;
+    margin: 0 0 20px 0;
+    font-weight: 500;
+}
+
+.chart-container {
+    width: 100%;
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.chart-empty {
+    color: #94a3b8;
+    font-size: 14px;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+@media (max-width: 1024px) {
+    .charts-grid {
+        grid-template-columns: 1fr;
+    }
+}

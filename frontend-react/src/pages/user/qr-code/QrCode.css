@@ -1,0 +1,137 @@
+.kode-container {
+  background: #f7f9fb;
+  min-height: 100vh;
+  padding: 20px;
+  font-family: "Inter", sans-serif;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  background: transparent;
+  box-shadow: none;
+  padding: 0;
+  border: none;
+}
+
+.header h2 {
+  font-size: 18px;
+  color: #0f3883;
+  font-weight: 600;
+  margin: 0;
+}
+
+.back {
+  color: #0f3883;
+  cursor: pointer;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+}
+
+/* INFO */
+.info {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.info h3 {
+  color: #0060ad;
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.info p {
+  color: #596064;
+  font-size: 14px;
+}
+
+/* QR CARD */
+.qr-card {
+  background: white;
+  padding: 24px;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.05);
+  margin-bottom: 12px; /* Lebih rapat ke tombol */
+}
+
+.qr-box {
+  background: #f0f4f7;
+  padding: 16px;
+  border-radius: 12px;
+  display: inline-block;
+}
+
+.qr-box img {
+  width: 180px;
+  height: auto;
+}
+
+.desc {
+  margin-top: 12px;
+  font-size: 13px;
+  color: #596064;
+}
+
+/* BUTTON */
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: 4px; /* Sangat rapat sesuai permintaan */
+  margin-bottom: 16px;
+}
+
+.btn {
+  width: 100%;
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  font-weight: 600;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  font-size: 14px;
+  margin-bottom: 0;
+}
+
+.btn svg {
+  font-size: 18px;
+}
+
+/* PRIMARY */
+.btn.primary {
+  background: linear-gradient(90deg, #041a53, #0059ff);
+  color: white;
+}
+
+/* SECONDARY */
+.btn.secondary {
+  background: #d8e3f8;
+  color: #475263;
+}
+
+/* NOTE */
+.note {
+  background: #f0f4f7;
+  padding: 16px;
+  border-radius: 12px;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 13px;
+  color: #596064;
+}
+
+.note svg {
+  color: #0060ad;
+  font-size: 18px;
+  flex-shrink: 0;
+  margin-top: 2px;
+}

@@ -1,0 +1,179 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+.header-topnavbar-teknisi {
+    flex: 1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background-color: #ffffff; /* Putih bersih sesuai gambar */
+    border-bottom: 1px solid #e2e8f0; 
+    height: 40px;
+    margin-left: 267px;
+}
+
+/* SEARCH BAR */
+.search-wrapper-teknisi {
+    display: flex;
+    align-items: center; 
+    justify-content: center;
+    padding: 8px 16px;
+    border-radius: 6px;
+    width: 350px;
+}
+
+.search-icon-teknisi {
+    font-size: 20px;
+    margin-right: 10px;
+}
+
+.search-input-teknisi {
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #475569;
+    font-size: 14px;
+    width: 100%;
+}
+
+/* RIGHT SECTION */
+.navbar-actions-teknisi {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.action-icons-teknisi {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.nav-icon-md-teknisi {
+    font-size: 24px;
+    color: #64748b;
+    cursor: pointer;
+}
+
+/* Badge Notifikasi Merah */
+.icon-badge-wrapper-teknisi {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.notification-dot {
+    position: absolute;
+    top: 2px;
+    right: 2px;
+    width: 8px;
+    height: 8px;
+    background-color: #ef4444; /* Merah terang */
+    border: 2px solid white;
+    border-radius: 50%;
+}
+
+.vertical-divider-teknisi {
+    width: 1px;
+    height: 30px;
+    background-color: #e2e8f0;
+}
+
+/* PROFILE */
+.profile-details-teknisi {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.user-info-teknisi {
+    display: flex;
+    flex-direction: column;
+    text-align: right;
+    line-height: 1.5;
+}
+
+.user-name-teknisi {
+    font-size: 14px;
+    font-weight: 700;
+    color: #1e293b;
+}
+
+.user-email-teknisi {
+    font-size: 11px;
+    color: #94a3b8;
+    font-weight: 500;
+}
+
+.profile-img-container-teknisi {
+    width: 40px;
+    height: 40px;
+    border-radius: 10px; /* Sedikit rounded sesuai gambar */
+    overflow: hidden;
+    background-color: #ddd;
+}
+
+.profile-img-teknisi {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.action-icons-teknisi button {
+    background: none;
+    box-shadow: none;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.profile-adm-wrapper {
+    position: relative;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.profileadm-dropdown-menu {
+    position: absolute;
+    top: 110%; 
+    right: 0;
+    background-color: white;
+    min-width: 180px;
+    box-shadow: 0px 8px 16px rgba(0,0,0,0.1);
+    border-radius: 8px;
+    padding: 8px 0;
+    z-index: 100;
+    border: 1px solid #eee;
+}
+
+.dropdown-item {
+    display: flex;
+    align-items: center;
+    padding: 10px 16px;
+    gap: 10px;
+    color: #333;
+    font-size: 14px;
+    transition: background 0.2s;
+}
+
+.dropdown-item:hover {
+    color: #2c3e50; 
+}
+
+.dropdown-icon {
+    font-size: 18px;
+    color: #666;
+}

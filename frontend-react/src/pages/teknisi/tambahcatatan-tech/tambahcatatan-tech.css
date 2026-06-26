@@ -1,0 +1,173 @@
+/* CONTAINER */
+.tambah-container {
+    padding: 24px 28px;
+}
+
+.tambah-container h1 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.subtitle {
+    color: #64748b;
+    margin-top: 5px;
+}
+
+/* WRAPPER */
+.form-wrapper {
+    display: flex;
+    gap: 24px;
+    margin-top: 20px;
+    align-items: flex-start;
+}
+
+/* LEFT PANEL */
+.left-panel {
+    width: 30%;
+}
+
+.info-box {
+    background: linear-gradient(180deg, #1e5bb8, #2563eb);
+    color: white;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 16px;
+}
+
+.info-box h3 {
+    margin-bottom: 10px;
+}
+
+.info-box p {
+    font-size: 14px;
+    line-height: 1.75;
+    color: #e0e7ff;
+}
+
+.guide-box {
+    background: #f8fafc;
+    padding: 18px;
+    border-radius: 12px;
+}
+
+.guide-box h4 {
+    margin-bottom: 10px;
+    color: #1e293b;
+    font-weight: 700;
+    font-size: 15px;
+}
+
+.guide-box ul {
+    padding-left: 18px;
+}
+
+.guide-box li {
+    margin-bottom: 8px;
+    color: #475569;
+    font-size: 13px;
+}
+
+/* RIGHT PANEL */
+.right-panel {
+    width: 70%;
+}
+
+.form-card {
+    background: #ffffff;
+    padding: 28px;
+    border-radius: 16px;
+    border-top: 4px solid #2563eb;
+    box-shadow: 0 16px 40px rgba(15, 23, 42, 0.08);
+}
+
+/* ROW */
+.row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+/* FORM GROUP */
+.form-group {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+/* LABEL */
+label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #334155;
+    margin-bottom: 8px;
+}
+
+/* INPUT */
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 14px 16px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    background: #f8fafc;
+    font-size: 14px;
+    color: #0f172a;
+    line-height: 20px;
+    box-sizing: border-box;
+}
+
+input[type="date"] {
+    min-height: 50px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+}
+
+select {
+    appearance: none;
+    min-height: 50px;
+}
+
+textarea {
+    resize: none;
+    min-height: 150px;
+}
+
+.row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+/* BUTTON */
+.button-group {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.btn-cancel {
+    background: #e2e8f0;
+    color: #334155;
+    padding: 10px 20px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-save {
+    background: #2563eb;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(37, 99, 235, 0.3);
+}
+
+.btn-save:hover {
+    background: #1d4ed8;
+}

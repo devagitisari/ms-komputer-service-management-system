@@ -1,0 +1,357 @@
+.va-container {
+  background: #fff;
+  min-height: 100vh;
+  padding-bottom: 160px;
+  font-family: "Inter", sans-serif;
+  
+  font-size: 14px;      /* ⬅️ NAIKIN BASE FONT */
+}
+
+/* HEADER */
+.va-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+}
+
+* {
+  font-family: "Inter", sans-serif;
+}
+
+.va-header h2 {
+  color: #0060AD;
+  font-size: 18px !important;
+  font-weight: 700;
+}
+
+.back-icon {
+  color: #0060AD;
+}
+
+/* CARD */
+.card {
+  margin: 16px;
+  padding: 16px;
+  border-radius: 16px;
+  background: #ffffff;
+
+  /* INI YANG BIKIN BAGUS */
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+  border: 1px solid #EEF2F6;
+}
+
+/* CARD ABU (lebih soft, bukan flat) */
+.card.grey {
+  background: #F6F8FA;
+}
+
+/* CARD PUTIH */
+.card.white {
+  background: #ffffff;
+}
+
+/* TOP */
+.top-info {
+  display: flex;
+  justify-content: space-between;
+}
+
+.label {
+  font-size: 16px;
+  color: #596064;
+  font-weight: 400;
+}
+
+.time {
+  font-size: 18px;
+  font-weight: 700;
+  color: #0060AD;
+  margin-top: 4px;
+}
+
+.service {
+  font-size: 20px;
+  font-weight: 600;
+  color: #2C3437;
+}
+
+/* TOTAL */
+.total-box {
+  margin-top: 13px;
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 14px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  border: 1px solid #EEF2F6;
+}
+
+.total-box span {
+  font-size: 13px;
+  color: #596064;
+}
+
+.total-box b {
+  font-size: 18px;
+  font-weight: 700;
+  color: #0F172A;
+}
+
+/* BANK */
+.bank-info {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.bank-info img {
+  width: 48px;
+  height: auto;
+  border-radius: 10px;
+}
+
+.bank-name {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.bank-type {
+  color: #596064;
+  font-size: 13px;
+}
+
+/* VA */
+.va-title {
+  margin-top: 16px;
+  font-size: 11px;
+  color: #596064;
+}
+
+.va-box {
+  margin-top: 10px;
+  background: #F6F8FA;
+  border-radius: 12px;
+  padding: 14px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  border: 1px solid #E3E8EF;
+}
+
+.va-box span {
+  color: #0060AD;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.va-box button {
+  background: #E6F0FF;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 10px;
+  color: #0060AD;
+  font-weight: 600;
+  font-size: 13px;
+}
+
+/* TITLE */
+.section-title {
+  margin: 24px 16px 12px;
+  font-weight: 700;
+  color: #0060AD; /* 🔥 Biar kelihatan dan konsisten */
+  font-size: 16px;
+}
+
+/* ACCORDION */
+.accordion {
+  margin: 10px 16px;
+  border-radius: 14px;
+  background: #F8FAFC; /* 🔥 Biar kontras dengan background utama */
+  border: 1px solid #EEF2F6;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.03);
+}
+
+.accordion.active {
+  background: #F3F7FF;
+  border: 1px solid #D6E4FF;
+}
+
+.accordion-head {
+  padding: 14px;
+  display: flex;
+  justify-content: space-between;
+  cursor: pointer;
+}
+
+.accordion-body {
+  padding: 12px;
+}
+
+/* STEP */
+.step {
+  margin-bottom: 10px;
+  font-size: 13px;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  color: #596064;
+}
+
+.step span {
+  min-width: 18px;
+  height: 18px;
+  background: #E6F0FF;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #0060AD;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+/* BUTTON */
+.bottom {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+
+  width: 100%; /* ⬅️ penting */
+  margin: 0;
+
+  box-sizing: border-box;
+  background: #fff;
+
+  padding: 16px;
+  padding-bottom: calc(16px + env(safe-area-inset-bottom));
+
+  border-radius: 20px 20px 0 0;
+  box-shadow: 0 -10px 30px rgba(0,0,0,0.08);
+
+  display: flex;
+  flex-direction: column;
+}
+
+.primary {
+  width: 100%;
+  height: 54px;
+  border-radius: 14px;
+  border: none;
+  background: linear-gradient(90deg, #041A53, #0059FF);
+  color: white;
+  font-weight: 700;
+}
+
+/* LINK BUTTON */
+.link-btn {
+  display: block;
+  width: 100%;
+  margin-top: 14px;
+  text-decoration: none;
+
+  background: transparent;
+  border: none;
+  outline: none;
+
+  color: #0060AD;
+  font-weight: 600;
+  font-size: 14px;
+
+  cursor: pointer;
+  text-align: center;
+
+  padding: 0;
+}
+
+.link-btn:hover {
+  text-decoration: underline;
+}
+
+.icon {
+  margin-right: 6px;
+}
+
+/* ACC ICON LEFT */
+.acc-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #2C3437;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+/* ICON STYLE */
+.accordion svg {
+  color: #0060AD;
+  font-size: 16px;
+}
+
+/* BUTTON ICON */
+.va-box button {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.link-btn:focus,
+.link-btn:active {
+  background: transparent;
+  outline: none;
+  box-shadow: none;
+}
+
+/* HAPUS GARIS & TITIK KIRI */
+.accordion-body::before,
+.accordion-body::after,
+.step::before,
+.step::after {
+  display: none !important;
+  content: none !important;
+}
+
+/* HAPUS SEMUA GARIS KIRI */
+.accordion-body {
+  border-left: none !important;
+  padding-left: 0 !important;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-size: 15px;
+}
+
+.label,
+.time,
+.service,
+.bank-name,
+.bank-type,
+.va-title,
+.va-box span,
+.total-box span,
+.total-box b {
+  font-size: unset !important;
+}
+
+.label { font-size: 14px; }
+.time { font-size: 20px; }
+.service { font-size: 18px; }
+
+.bank-name { font-size: 16px; }
+.bank-type { font-size: 13px; }
+
+.va-title { font-size: 12px; }
+.va-box span { font-size: 16px; }
+
+.total-box span { font-size: 13px; }
+.total-box b { font-size: 18px; }
+

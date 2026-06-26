@@ -1,0 +1,728 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+/* ── WRAPPER ─────────────────────────────────────────────────────────────── */
+.lk-container {
+    width: 100%;
+    min-height: 100vh;
+    background-color: #eeeff3;
+    font-family: 'Inter', sans-serif;
+    box-sizing: border-box;
+}
+
+.lk-wrapper {
+    margin-left: 260px;
+    width: calc(100% - 260px);
+    min-height: 100vh;
+    padding: 28px 30px 48px;
+    box-sizing: border-box;
+}
+
+/* ── HEADER ──────────────────────────────────────────────────────────────── */
+.lk-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.lk-header-left h1 {
+    font-size: 26px;
+    font-weight: 700;
+    color: #1e293b;
+    margin: 0 0 4px;
+    letter-spacing: -0.5px;
+}
+
+.lk-header-left p {
+    font-size: 14px;
+    color: #64748b;
+    margin: 0;
+}
+
+.lk-header-right {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.lk-filter-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #ffffff;
+    padding: 5px 15px;
+    border-radius: 12px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.lk-filter-select {
+    border: 1px solid #e2e8f0;
+    padding: 3px 10px !important;
+    border-radius: 8px;
+    font-size: 13px;
+    font-family: 'Inter', sans-serif;
+    color: #1e293b;
+    background: #ffffff;
+    cursor: pointer;
+    transition: border-color 0.2s;
+    margin: 0;
+    appearance: unset;
+}
+
+.lk-filter-select:focus {
+    outline: none;
+    border-color: #6366f1;
+}
+
+.lk-filter-dash {
+    color: #94a3b8;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.lk-btn-terapkan {
+    background: #2563eb;
+    color: #ffffff;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    font-family: 'Inter', sans-serif;
+    cursor: pointer;
+    transition: background 0.2s, box-shadow 0.2s;
+}
+
+.lk-btn-terapkan:hover {
+    background: #1d4ed8;
+    box-shadow: 0 2px 8px rgba(37, 99, 235, 0.2);
+}
+
+.lk-btn-reset {
+    background: #f1f5f9;
+    color: #475569;
+    border: 1px solid #e2e8f0;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    font-family: 'Inter', sans-serif;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.lk-btn-reset:hover {
+    background: #e2e8f0;
+    color: #1e293b;
+}
+
+/* ── ERROR ───────────────────────────────────────────────────────────────── */
+.lk-error {
+    color: #ef4444;
+    font-size: 13px;
+    margin-bottom: 16px;
+}
+
+/* ── TARGET BANNER ───────────────────────────────────────────────────────── */
+.lk-target-banner {
+    background: linear-gradient(135deg, #2563eb 0%, #91b3fe 100%);
+    border-radius: 16px;
+    padding: 18px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.lk-target-info {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.lk-target-icon {
+    font-size: 28px;
+    color: #ffffff;
+    flex-shrink: 0;
+}
+
+.lk-target-label {
+    display: block;
+    font-size: 11px;
+    font-weight: 700;
+    color: rgba(255,255,255,0.75);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 3px;
+}
+
+.lk-target-sub {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.lk-target-right {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 6px;
+    min-width: 200px;
+}
+
+.lk-target-pct {
+    font-size: 22px;
+    font-weight: 800;
+    color: #ffffff;
+    line-height: 1;
+}
+
+.lk-progress-track {
+    width: 100%;
+    height: 8px;
+    background: rgba(255,255,255,0.25);
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+.lk-progress-fill {
+    height: 100%;
+    background: #ffffff;
+    border-radius: 999px;
+    transition: width 0.6s ease;
+}
+
+/* ── 3 KARTU RINGKASAN ───────────────────────────────────────────────────── */
+.lk-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.lk-card {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+}
+
+.lk-card-icon-wrap {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.lk-card-icon {
+    font-size: 24px;
+}
+
+.lk-card-green .lk-card-icon-wrap { background: #dcfce7; }
+.lk-card-green .lk-card-icon      { color: #16a34a; }
+
+.lk-card-blue .lk-card-icon-wrap  { background: #dbeafe; }
+.lk-card-blue .lk-card-icon       { color: #2563eb; }
+
+.lk-card-purple .lk-card-icon-wrap { background: #ede9fe; }
+.lk-card-purple .lk-card-icon      { color: #7c3aed; }
+
+.lk-card-label {
+    font-size: 11px;
+    font-weight: 600;
+    color: #94a3b8;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    margin: 0 0 4px;
+}
+
+.lk-card-val {
+    font-size: 20px;
+    font-weight: 800;
+    color: #1e293b;
+    margin: 0;
+    line-height: 1.2;
+}
+
+/* ── BARIS GRAFIK ────────────────────────────────────────────────────────── */
+.lk-chart-row {
+    display: grid;
+    grid-template-columns: 1fr 380px;
+    gap: 16px;
+    margin-bottom: 20px;
+    align-items: start;
+}
+
+.lk-chart-left {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.lk-chart-right {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* ── CARD GRAFIK BASE ────────────────────────────────────────────────────── */
+.lk-chart-card {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+}
+
+.lk-chart-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.lk-chart-title {
+    font-size: 13px;
+    font-weight: 700;
+    color: #1e293b;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+}
+
+/* ── PIE CHART ───────────────────────────────────────────────────────────── */
+.lk-pie-wrap {
+    display: flex;
+    justify-content: center;
+}
+
+/* ── METODE PEMBAYARAN (bar horizontal custom) ───────────────────────────── */
+.lk-metode-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.lk-metode-item {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.lk-metode-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.lk-metode-name {
+    font-size: 12px;
+    font-weight: 600;
+    color: #334155;
+}
+
+.lk-metode-val {
+    font-size: 12px;
+    font-weight: 700;
+    color: #1e293b;
+}
+
+.lk-metode-track {
+    width: 100%;
+    height: 7px;
+    background: #f1f5f9;
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+.lk-metode-fill {
+    height: 100%;
+    border-radius: 999px;
+    transition: width 0.5s ease;
+}
+
+.lk-metode-count {
+    font-size: 10px;
+    color: #94a3b8;
+}
+
+/* ── TABEL RIWAYAT ───────────────────────────────────────────────────────── */
+.lk-table-card {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+}
+
+.lk-table-count {
+    font-size: 12px;
+    color: #94a3b8;
+    font-weight: 500;
+}
+
+.lk-table-wrap {
+    overflow-x: auto;
+}
+
+.lk-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.lk-table thead th {
+    font-size: 11px;
+    font-weight: 700;
+    color: #94a3b8;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    padding: 10px 14px;
+    border-bottom: 1px solid #f1f5f9;
+    text-align: left;
+    white-space: nowrap;
+    background: #f8fafc;
+}
+
+.lk-table tbody td {
+    padding: 13px 14px;
+    border-bottom: 1px solid #f1f5f9;
+    font-size: 13px;
+    color: #334155;
+    vertical-align: middle;
+}
+
+.lk-table tbody tr:last-child td { border-bottom: none; }
+.lk-table tbody tr:hover { background: #f8fafc; }
+
+.lk-td-kode   { font-size: 12px; font-weight: 700; color: #64748b; white-space: nowrap; }
+.lk-td-date   { font-size: 12px; color: #64748b; white-space: nowrap; }
+.lk-td-nama   { font-weight: 600; color: #1e293b; }
+.lk-td-metode { font-size: 12px; color: #475569; }
+.lk-td-total  { font-weight: 700; color: #1e293b; white-space: nowrap; }
+
+/* ── BADGE JENIS ─────────────────────────────────────────────────────────── */
+.lk-badge {
+    font-size: 11px;
+    font-weight: 700;
+    padding: 3px 10px;
+    border-radius: 999px;
+    display: inline-block;
+    white-space: nowrap;
+}
+
+.lk-jenis-service     { background: #dbeafe; color: #2563eb; }
+.lk-jenis-maintenance { background: #ede9fe; color: #7c3aed; }
+
+/* ── TOOLTIP ─────────────────────────────────────────────────────────────── */
+.lk-tooltip {
+    background: #1e2535;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 14px;
+    font-family: 'Inter', sans-serif;
+}
+
+.lk-tooltip-label {
+    font-size: 11px;
+    color: #94a3b8;
+    margin: 0 0 4px;
+}
+
+.lk-tooltip-val {
+    font-size: 14px;
+    font-weight: 700;
+    color: #e2e8f0;
+    margin: 0;
+}
+
+.lk-tooltip-sub {
+    font-size: 11px;
+    color: #94a3b8;
+    margin: 2px 0 0;
+}
+
+/*PERFORMA PER JENIS LYAMANNN*/
+.lk-performa-card {
+    /* margin ditangani oleh gap lk-chart-right */
+}
+
+.lk-performa-periode {
+    font-size: 11px;
+    font-weight: 600;
+    color: #94a3b8;
+}
+
+.lk-performa-rows {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-bottom: 12px;
+}
+
+.lk-performa-row {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.lk-performa-row-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+}
+
+.lk-performa-left {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.lk-performa-icon {
+    width: 28px;
+    height: 28px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.lk-performa-icon-svg {
+    font-size: 18px;
+}
+
+.lk-performa-name {
+    font-size: 12px;
+    font-weight: 600;
+    color: #334155;
+}
+
+.lk-performa-right {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 3px;
+}
+
+.lk-performa-nominal {
+    font-size: 14px;
+    font-weight: 700;
+    color: #1e293b;
+    white-space: nowrap;
+}
+
+.lk-performa-meta {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.lk-performa-pct {
+    font-size: 10px;
+    font-weight: 700;
+    padding: 1px 7px;
+    border-radius: 999px;
+    white-space: nowrap;
+}
+
+.lk-performa-count {
+    font-size: 10px;
+    color: #94a3b8;
+    white-space: nowrap;
+}
+
+.lk-performa-track {
+    width: 100%;
+    height: 7px;
+    background: #f1f5f9;
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+.lk-performa-fill {
+    height: 100%;
+    border-radius: 999px;
+    transition: width 0.6s ease;
+}
+
+/* Kotak rata-rata bawah */
+.lk-performa-avg-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    border-top: 1px solid #f1f5f9;
+    padding-top: 12px;
+    margin-top: 2px;
+}
+
+.lk-performa-avg-box {
+    background: #f8fafc;
+    border-radius: 10px;
+    padding: 10px 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.lk-performa-avg-label {
+    font-size: 11px;
+    color: #64748b;
+    font-weight: 500;
+}
+
+.lk-performa-avg-val {
+    font-size: 14px;
+    font-weight: 800;
+    line-height: 1;
+}
+
+
+/* ── LOADING / NO DATA ───────────────────────────────────────────────────── */
+.lk-loading,
+.lk-no-data {
+    font-size: 13px;
+    color: #94a3b8;
+    text-align: center;
+    padding: 24px 0;
+    margin: 0;
+}
+
+/* ── RESPONSIVE ──────────────────────────────────────────────────────────── */
+@media (max-width: 1200px) {
+    .lk-chart-row { grid-template-columns: 1fr 340px; }
+}
+
+@media (max-width: 1024px) {
+    .lk-chart-row { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 900px) {
+    .lk-wrapper { margin-left: 0; width: 100%; padding: 16px; }
+    .lk-cards   { grid-template-columns: 1fr 1fr; }
+    .lk-header  { flex-direction: column; align-items: flex-start; }
+}
+
+@media (max-width: 500px) {
+    .lk-cards { grid-template-columns: 1fr; }
+    .lk-target-banner { flex-direction: column; align-items: flex-start; }
+    .lk-target-right  { width: 100%; align-items: flex-start; }
+}
+
+/* ── EXPORT BUTTONS ──────────────────────────────────────────────────────── */
+.lk-table-header-right {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.lk-btn-export {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 6px 13px;
+    border: none;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 600;
+    font-family: 'Inter', sans-serif;
+    cursor: pointer;
+    transition: background 0.2s, box-shadow 0.2s;
+}
+
+.lk-btn-export svg {
+    font-size: 15px;
+}
+
+.lk-btn-excel {
+    background: #dcfce7;
+    color: #16a34a;
+}
+
+.lk-btn-excel:hover {
+    background: #bbf7d0;
+    box-shadow: 0 2px 6px rgba(22, 163, 74, 0.2);
+}
+
+.lk-btn-pdf {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+.lk-btn-pdf:hover {
+    background: #fecaca;
+    box-shadow: 0 2px 6px rgba(220, 38, 38, 0.2);
+}
+
+/*===PAGINATIIOMNN*/
+.lk-pagination-container {
+    padding: 0;
+}
+
+.lk-pagination {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    padding: 10px 16px;
+    margin-top: 10px;
+    background-color: #fff;
+    border-top: 1px solid #f1f5f9;
+    border-radius: 0 0 16px 16px;
+}
+
+.lk-pagination-info {
+    font-size: 11px;
+    font-weight: 700;
+    color: #64748b;
+    text-transform: uppercase;
+    margin: 0;
+    line-height: 1;
+    align-self: center;
+}
+
+.lk-pagination-buttons {
+    display: flex;
+    gap: 8px;
+}
+
+.lk-btn-page {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #e2e8f0;
+    background: #fff;
+    border-radius: 6px;
+    color: #64748b;
+    cursor: pointer;
+    font-size: 13px;
+    transition: background 0.2s, color 0.2s;
+}
+
+.lk-btn-page:hover:not(:disabled):not(.active) {
+    background: #f1f5f9;
+    color: #1e293b;
+}
+
+.lk-btn-page:disabled {
+    cursor: not-allowed;
+    opacity: 0.4;
+}
+
+.lk-btn-page.active {
+    background-color: #2563eb;
+    color: #fff;
+    border-color: #2563eb;
+    box-shadow: 0 4px 10px rgba(99, 102, 241, 0.3);
+}
+

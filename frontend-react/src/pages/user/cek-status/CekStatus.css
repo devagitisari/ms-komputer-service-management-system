@@ -1,0 +1,297 @@
+.status-container {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  font-family: 'Inter', sans-serif;
+}
+
+/* TEXT */
+.status-container h1 {
+  font-family: 'Manrope', sans-serif;
+  font-size: 30px;
+  font-weight: 800;
+  letter-spacing: 0px;
+  line-height: 36px;
+  margin: 0;
+}
+
+.status-container p {
+  color: #596064;
+  font-size: 14px;
+  margin: 0;
+}
+
+/* ================= INPUT CARD ================= */
+.input-card {
+  background: #F0F4F7;
+  padding: 16px;
+  border-radius: 14px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.input-card label {
+  font-size: 11px;
+  font-weight: 600;
+  color: #596064;
+  letter-spacing: 1px;
+}
+
+.input-card input {
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  background: #E3E9ED;
+  font-family: 'Inter', sans-serif;
+}
+
+/* BUTTON */
+.btn {
+  margin-top: 4px;
+  padding: 14px;
+  border-radius: 12px;
+  border: none;
+  background: linear-gradient(180deg, #0B2C6B, #0059FF);
+  color: white;
+  font-weight: 600;
+  font-family: 'Inter', sans-serif;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+/* ================= STATUS CARD ================= */
+.status-card {
+  background: #EAF1F5;
+  padding: 16px;
+  border-radius: 14px;
+}
+
+.status-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.status-row small {
+  font-size: 11px;
+  color: #596064;
+}
+
+.status-row h3 {
+  margin: 4px 0;
+  color: #0060AD;
+  font-family: 'Manrope', sans-serif;
+}
+
+/* ICON */
+.icon-status {
+  width: 42px;
+  height: 42px;
+  background: #DCEBFF;
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #0060AD;
+}
+
+/* PROGRESS */
+.progress-bar {
+  height: 6px;
+  background: #DCE4E8;
+  border-radius: 10px;
+  margin: 10px 0;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #0060AD;
+  border-radius: 10px;
+}
+
+/* ================= DETAIL CARD ================= */
+.detail-card {
+  background: #EAF1F5;
+  border-radius: 16px;
+  padding: 16px;
+  border: 1px solid #CFE0EC;
+}
+
+/* HEADER */
+.detail-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.detail-header h3 {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 700;
+  color: #2C3437;
+  font-family: 'Manrope', sans-serif;
+}
+
+.detail-header .id {
+  font-size: 12px;
+  color: #0060AD;
+  font-weight: 600;
+}
+
+/* ================= TIMELINE ================= */
+.timeline {
+  position: relative;
+  margin-bottom: 14px;
+}
+
+/* garis vertikal satu */
+.timeline::before {
+  content: "";
+  position: absolute;
+  left: 4px;
+  top: 10px;
+  bottom: 10px;
+  width: 2px;
+  background: #DCE4E8;
+  z-index: 0;
+}
+
+.tl-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 14px;
+  position: relative;
+}
+
+.tl-row:last-child {
+  margin-bottom: 0;
+}
+
+/* kolom kiri */
+.tl-left {
+  width: 10px;
+  display: flex;
+  justify-content: center;
+  flex-shrink: 0;
+  position: relative;
+  z-index: 1;
+  padding-top: 3px;
+}
+
+/* dot */
+.tl-dot {
+  display: block;
+  width: 10px;
+  height: 10px;
+  min-width: 10px;
+  min-height: 10px;
+  border-radius: 50%;
+  box-sizing: border-box;
+}
+
+.tl-done {
+  background: #0060AD;
+}
+
+.tl-current {
+  background: #0060AD;
+  box-shadow: 0 0 0 2px #fff, 0 0 0 4px #BFDBFE;
+}
+
+.tl-pending {
+  background: #D1D5DB;
+  border: 2px solid #D1D5DB;
+}
+
+/* konten */
+.tl-content {
+  flex: 1;
+}
+
+.tl-content h4 {
+  margin: 0 0 2px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #2C3437;
+}
+
+.tl-content p {
+  margin: 0;
+  font-size: 11px;
+  color: #596064;
+}
+
+/* note — kotak abu-abu */
+.tl-note {
+  display: block;
+  margin-top: 5px;
+  padding: 7px 10px;
+  background: #E8EDF2;
+  border-radius: 6px;
+  font-size: 11px;
+  color: #475263;
+}
+
+/* ================= COST ================= */
+.cost-box {
+  background: white;
+  padding: 12px;
+  border-radius: 12px;
+  margin-top: 14px;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 12px;
+  font-size: 13px;
+  margin-bottom: 6px;
+}
+
+.row span:last-child {
+  text-align: right;
+  white-space: nowrap;
+}
+
+.total {
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px dashed #C9D3DA;
+  display: flex;
+  justify-content: space-between;
+}
+
+.total b {
+  color: #0060AD;
+  font-family: 'Manrope', sans-serif;
+}
+
+/* ================= FLOAT WA ================= */
+.wa {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 50px;
+  height: 50px;
+  background: #25D366;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 22px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+  text-decoration: none;
+}

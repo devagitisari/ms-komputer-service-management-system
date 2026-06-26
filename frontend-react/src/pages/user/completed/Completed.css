@@ -1,0 +1,253 @@
+.completed-page {
+  background: #f7f9fb;
+  min-height: 100vh;
+  padding: 20px;
+  font-family: "Inter", sans-serif;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  box-sizing: border-box;
+}
+
+/* HEADER */
+.completed-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.completed-header h2 {
+  font-size: 18px;
+  color: #0f3883;
+  font-weight: 700;
+  margin: 0;
+}
+
+.completed-back {
+  color: #0060ad;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+/* STATUS */
+.completed-status {
+  text-align: center;
+  background: linear-gradient(135deg, #F59E0B 0%, #FBBF24 100%);
+  border-radius: 16px;
+  padding: 24px 16px;
+  box-shadow: 0 8px 24px rgba(245, 158, 11, 0.25);
+  position: relative;
+  overflow: hidden;
+}
+
+.completed-status::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  right: -20%;
+  width: 200px;
+  height: 200px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+  z-index: 0;
+}
+
+.completed-circle {
+  width: 56px;
+  height: 56px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 12px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  position: relative;
+  z-index: 1;
+}
+
+.completed-circle svg {
+  color: white;
+  font-size: 26px;
+}
+
+.completed-badge {
+  display: inline-block;
+  background: rgba(255, 255, 255, 0.25);
+  color: white;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  position: relative;
+  z-index: 1;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  margin-bottom: 8px;
+}
+
+.completed-status h1 {
+  margin: 8px 0 6px;
+  font-size: 20px;
+  font-weight: 800;
+  color: white;
+  position: relative;
+  z-index: 1;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.completed-status p {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.95);
+  margin: 0;
+  line-height: 1.5;
+  position: relative;
+  z-index: 1;
+}
+
+/* CARD */
+.completed-card {
+  background: white;
+  border-radius: 14px;
+  padding: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+}
+
+.completed-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.completed-between {
+  margin-bottom: 14px;
+}
+
+.completed-right {
+  text-align: right;
+}
+
+.completed-card small {
+  font-size: 10px;
+  color: #747c80;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.completed-card h4 {
+  font-size: 15px;
+  font-weight: 700;
+  color: #2c3437;
+  margin: 2px 0 0;
+}
+
+.completed-device {
+  background: #f0f4f7;
+  padding: 12px 14px;
+  border-radius: 10px;
+  margin-bottom: 12px;
+}
+
+.completed-device h3 {
+  font-size: 14px;
+  font-weight: 700;
+  margin: 0 0 2px;
+  color: #2c3437;
+}
+
+.completed-device p {
+  font-size: 12px;
+  color: #596064;
+  margin: 0;
+}
+
+/* PRICE */
+.completed-price {
+  background: #f8fafc;
+  border-radius: 10px;
+  padding: 12px;
+}
+
+.completed-price .completed-row {
+  margin-bottom: 4px;
+}
+
+.completed-price .completed-row span {
+  font-size: 13px;
+  color: #596064;
+}
+
+.completed-total {
+  border-top: 1px dashed #E2E8F0;
+  padding-top: 10px;
+  margin-top: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.completed-total span {
+  font-size: 13px;
+  font-weight: 600;
+  color: #2c3437;
+}
+
+.completed-total strong {
+  color: #0060ad;
+  font-size: 15px;
+  font-weight: 800;
+}
+
+/* FEEDBACK */
+.completed-feedback {
+  background: #eaf1ff;
+  border-radius: 14px;
+  padding: 20px;
+  text-align: center;
+}
+
+.completed-star {
+  width: 36px;
+  height: 36px;
+  background: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 8px;
+}
+
+.completed-star svg {
+  color: #0060ad;
+  font-size: 16px;
+}
+
+.completed-feedback h3 {
+  margin: 0 0 6px;
+  font-size: 15px;
+  font-weight: 700;
+  color: #002b52;
+}
+
+.completed-feedback p {
+  font-size: 12px;
+  color: #475263;
+  margin: 0 0 14px;
+}
+
+.completed-btn {
+  width: 100%;
+  padding: 13px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(90deg, #041a53, #0059ff);
+  color: white;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+}

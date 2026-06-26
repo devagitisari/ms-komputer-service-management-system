@@ -1,0 +1,171 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+.login-container-admin, 
+.login-container-admin input, 
+.login-container-admin button {
+    font-family: 'Inter', sans-serif;
+}
+
+/* Container Utama */
+.login-container-admin {
+    display: flex;
+    height: 100vh;
+    width: 100%;
+}
+
+/* Bagian Kiri */
+.login-left-admin {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: white;
+}
+
+.form-box-admin {
+    width: 80%;
+    max-width: 400px;
+    text-align: center;
+}
+
+
+.login-left-admin .form-box-admin h1 {
+    color: #0f172a; /* Warna Navy Gelap sesuai gambar */
+    font-size: 32px;
+    font-weight: 600;
+    font-family: 'Inter', sans-serif;
+}
+
+.login-left-admin .form-box-admin p {
+    margin-bottom: 20px;
+    color: #0f172a; /* Warna Navy Gelap sesuai gambar */
+    font-size: 14px;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Bagian Kanan */
+.login-right {
+    flex: 1;
+    position: relative;
+    overflow: hidden;
+}
+
+.bg-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Efek Gradasi Hitam pada Gambar */
+.overlay-gradient {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.1), rgba(0,0,0,0.8));
+    z-index: 1;
+}
+
+.logo-overlay {
+    position: absolute;
+    bottom: 10%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 400px;
+    z-index: 2;
+}
+
+.input-group-loginadmin {
+    position: relative;   /* ❗ WAJIB supaya icon bisa nempel di input */
+    margin-bottom: 10px;
+}
+
+.input-group-loginadmin label {
+    display: block; 
+    text-align: left;
+    margin-bottom: 0;
+    font-size: 14px;
+    font-weight: 500;
+    color: #2d2d2d;
+}
+
+.password-wrapper-loginadmin {
+    width: 100%;
+    position: relative; 
+    display: flex;
+    align-items: center;
+}
+
+.input-group-loginadmin input {
+    width: 100%;
+    padding: 12px; 
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    box-sizing: border-box; 
+    background-color: #fff;
+    color: #333;
+}
+
+/* Hide native password reveal icons */
+.input-group-loginadmin input[type="password"]::-ms-reveal,
+.input-group-loginadmin input[type="password"]::-webkit-reveal {
+    display: none;
+}
+
+.password-wrapper-loginadmin input {
+    padding-right: 45px; 
+}
+
+.eye-icon {
+    position: absolute;
+    right: 10px;
+    cursor: pointer;
+    color: #666;
+    display: flex;
+    align-items: center;
+}
+
+.extra-options-loginadmin {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.extra-options-loginadmin label {
+    display: flex;
+    align-items: center;
+    font-size: 12px;
+}
+.extra-options-loginadmin input[type="checkbox"] {
+    width: 18px;      
+    height: 18px;     
+    margin-right: 8px; 
+    cursor: pointer;
+}
+
+.extra-options-loginadmin a {
+    color: #0f172a; /* Warna Navy Gelap sesuai gambar */
+    text-decoration: none;
+    font-size: 12px;
+}
+
+.login-btn-admin {
+    width: 100%;
+    padding: 12px;
+    background-color: #0f172a; /* Warna Navy Gelap sesuai gambar */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    margin-top: 20px;
+    cursor: pointer;
+}

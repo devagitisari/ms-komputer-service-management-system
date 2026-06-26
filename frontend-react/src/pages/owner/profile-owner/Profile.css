@@ -1,0 +1,182 @@
+.owner-profile-page-container {
+    margin-left: 260px;
+    padding: 20px 30px 20px 30px;
+    background-color: #f1f5f9;
+    min-height: 100vh;
+    color: #333;
+}
+
+/* Header */
+.owner-profile-header-section {
+    border-bottom: 1px dashed #656565;
+    padding-bottom: 20px;
+    margin-bottom: 30px;
+}
+
+.owner-profile-header-section h1 { font-size: 24px; font-weight: 700; margin-bottom: 4px; }
+.owner-profile-header-section p { color: #888; font-size: 14px; }
+
+/* Grid Layout */
+.owner-profile-main-grid {
+    display: grid;
+    grid-template-columns: 320px 1fr;
+    gap: 20px;
+    align-items: start;
+}
+
+/* Card Style */
+.owner-profile-card-left,
+.owner-profile-card-right {
+    background: #fff;
+    border: 1px solid #eee;
+    border-radius: 12px;
+    padding: 24px;
+}
+
+.owner-user-intro { text-align: center; margin-bottom: 20px; }
+.owner-display-name { font-size: 20px; font-weight: 700; color: #1e293b; }
+.owner-display-email { color: #888; font-size: 14px; margin-top: 4px; }
+
+.owner-avatar-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.owner-avatar-outline {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    padding: 8px;
+    border: 2px solid #f0f0f0;
+}
+
+.owner-main-avatar {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.owner-profile-action-btns {
+    display: flex;
+    gap: 10px;
+}
+
+.owner-btn-upload,
+.owner-btn-delete {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.owner-btn-upload { background: #1a1a1a; color: white; border: none; }
+.owner-btn-delete { background: #fff; color: #ff4d4d; border: 1px solid #ff4d4d; }
+
+/* Details Card (Kanan) */
+.owner-card-header-prof {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.owner-card-header-prof h3 {
+    font-size: 16px;
+    font-weight: 700;
+    color: #1e293b;
+}
+
+.owner-btn-save-changes {
+    background-color: #27ae60;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    animation: ownerFadeIn 0.3s ease-in;
+}
+
+@keyframes ownerFadeIn {
+    from { opacity: 0; transform: translateY(-5px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Tabs Styling */
+.owner-tabs-container {
+    display: flex;
+    gap: 20px;
+    border-bottom: 1px solid #eee;
+    margin-bottom: 25px;
+}
+
+.owner-tab-btn {
+    background: none;
+    border: none;
+    padding: 10px 5px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #888;
+    cursor: pointer;
+    position: relative;
+    transition: 0.3s;
+}
+
+.owner-tab-btn.active {
+    color: #1a1a1a;
+}
+
+.owner-tab-btn.active::after {
+    content: '';
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: #1a1a1a;
+}
+
+/* Form Input Styling */
+.owner-form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.owner-input-box label {
+    display: block;
+    font-size: 12px;
+    color: #999;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+}
+
+.owner-input-box input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 14px;
+    color: #333;
+    transition: 0.2s;
+    box-sizing: border-box;
+}
+
+.owner-input-box input:focus {
+    outline: none;
+    border-color: #1a1a1a;
+    background-color: #fafafa;
+}

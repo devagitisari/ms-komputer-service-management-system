@@ -1,0 +1,582 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+/* ── WRAPPER ─────────────────────────────────────────────────────────────── */
+.dk-container {
+    width: 100%;
+    min-height: 100vh;
+    background-color: #eeeff3;
+    font-family: 'Inter', sans-serif;
+    box-sizing: border-box;
+}
+
+.dk-wrapper {
+    margin-left: 260px;
+    width: calc(100% - 260px);
+    min-height: 100vh;
+    padding: 28px 30px 40px;
+    box-sizing: border-box;
+}
+
+/* ── HEADER ──────────────────────────────────────────────────────────────── */
+.dk-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.dk-header-left h1 {
+    font-size: 26px;
+    font-weight: 700;
+    color: #1e293b;
+    margin: 0 0 4px;
+    letter-spacing: -0.5px;
+}
+
+.dk-header-left p {
+    font-size: 14px;
+    color: #64748b;
+    margin: 0;
+}
+
+.dk-btn-tambah {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background: #2563eb;
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 18px;
+    font-size: 13px;
+    font-weight: 600;
+    font-family: 'Inter', sans-serif;
+    cursor: pointer;
+    transition: background 0.2s;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.dk-btn-tambah:hover { background: #1d4ed8; }
+
+/* ── TABLE PANEL ─────────────────────────────────────────────────────────── */
+.dk-tablepanel { width: 100%; }
+
+.dk-table-section { width: 100%; }
+
+/* ── SEARCH ──────────────────────────────────────────────────────────────── */
+.dk-search {
+    width: 100%;
+    padding: 11px 16px;
+    margin-bottom: 16px;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    font-size: 13px;
+    font-family: 'Inter', sans-serif;
+    background: #ffffff;
+    color: #1e293b;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+    box-sizing: border-box;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.dk-search:focus {
+    outline: none;
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59,130,246,0.1);
+}
+
+.dk-search::placeholder { color: #94a3b8; }
+
+.dk-filter-group {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.dk-filter-btn {
+    padding: 7px 18px;
+    border: 1.5px solid #e2e8f0;
+    border-radius: 10px;
+    font-size: 12px;
+    font-weight: 600;
+    font-family: 'Inter', sans-serif;
+    color: #64748b;
+    background: #ffffff;
+    cursor: pointer;
+    transition: all 0.18s;
+}
+
+.dk-filter-btn:hover {
+    border-color: #3b82f6;
+    color: #3b82f6;
+    background: #eff6ff;
+}
+
+.dk-filter-active {
+    background: #2563eb;
+    border-color: #2563eb;
+    color: #ffffff;
+}
+
+.dk-filter-active:hover {
+    background: #1d4ed8;
+    border-color: #1d4ed8;
+    color: #ffffff;
+}
+
+/* ── TABLE WRAP ──────────────────────────────────────────────────────────── */
+.dk-table-wrap {
+    background: #ffffff;
+    border-radius: 14px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    overflow: visible; /* penting agar floating menu tidak terpotong */
+}
+
+/* ── TABLE INFO BAR ──────────────────────────────────────────────────────── */
+.dk-table-info {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 16px;
+    border-bottom: 1px solid #f1f5f9;
+    font-size: 13px;
+    color: #475569;
+}
+
+.dk-info-icon {
+    font-size: 18px;
+    color: #3b82f6;
+    flex-shrink: 0;
+}
+
+.dk-table-info strong { color: #1e293b; }
+
+/* ── TABLE ───────────────────────────────────────────────────────────────── */
+.dk-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+.dk-table thead th {
+    background-color: #f0f7ff;
+    font-size: 11px;
+    font-weight: 700;
+    color: #64748b;
+    padding: 13px 20px;
+    text-align: center;
+    border-bottom: 1px solid #dbeafe;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+/* Header Nama — left-aligned, indent memperhitungkan avatar+gap */
+.dk-table thead th:first-child {
+    text-align: left;
+    padding-left: 70px; /* 20px cell + 36px avatar + 14px gap */
+    width: 40%;
+}
+
+/* Posisi & Status — tetap center */
+.dk-table thead th:nth-child(2),
+.dk-table thead th:nth-child(3) {
+    width: 20%;
+}
+
+/* Aksi — center, kolom kecil */
+.dk-table thead th:last-child {
+    width: 80px;
+    padding-left: 8px;
+    padding-right: 8px;
+}
+
+.dk-table tbody td {
+    padding: 13px 20px;
+    border-bottom: 1px solid #f1f5f9;
+    font-size: 13px;
+    color: #334155;
+    vertical-align: middle;
+    text-align: center;
+}
+
+/* Kolom Nama — left-align */
+.dk-table tbody td:first-child {
+    text-align: left;
+    padding-left: 20px;
+}
+
+/* Kolom Aksi — minimal padding */
+.dk-table tbody td:last-child {
+    padding-left: 8px;
+    padding-right: 8px;
+}
+
+.dk-table tbody tr:last-child td { border-bottom: none; }
+.dk-table tbody tr:hover { background: #f8fafc; transition: background 0.12s; }
+
+.dk-center {
+    text-align: center !important;
+    color: #94a3b8;
+    padding: 40px 0 !important;
+    font-size: 13px;
+}
+
+/* ── USER INFO ───────────────────────────────────────────────────────────── */
+.dk-info-user {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.dk-ava {
+    width: 36px;
+    height: 36px;
+    flex-shrink: 0;
+    background: linear-gradient(135deg, #dbeafe 0%, #bfdbfe 100%);
+    color: #2563eb;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 11px;
+    letter-spacing: 0.5px;
+}
+
+.dk-namanya {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 2px;
+    min-width: 0;
+}
+
+.dk-nama {
+    font-weight: 600;
+    color: #1e293b;
+    font-size: 13.5px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    line-height: 1.4;
+}
+
+.dk-email {
+    font-size: 11.5px;
+    color: #94a3b8;
+    font-weight: 400;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    line-height: 1.4;
+}
+
+/* ── BADGES ──────────────────────────────────────────────────────────────── */
+.dk-badge-posisi {
+    padding: 4px 12px;
+    border-radius: 999px;
+    font-size: 11px;
+    font-weight: 700;
+    display: inline-block;
+}
+
+.dk-posisi-admin   { background: #ede9fe; color: #7c3aed; }
+.dk-posisi-teknisi { background: #dbeafe; color: #2563eb; }
+
+.dk-badge-status {
+    font-size: 12px;
+    font-weight: 600;
+    display: flex;
+    justify-content: center;
+    position: relative;
+}
+
+.dk-status-aktif    { color: #16a34a; }
+.dk-status-nonaktif { color: #b21818; }
+
+/* ── AKSI + FLOATING MENU ────────────────────────────────────────────────── */
+.dk-aksi-wrap {
+    display: flex;
+    justify-content: center;
+    position: relative;
+}
+
+.dk-btn-menu {
+    background: none;
+    border: none;
+    color: #94a3b8;
+    font-size: 22px;
+    cursor: pointer;
+    padding: 4px;
+    border-radius: 6px;
+    transition: color 0.2s, background 0.2s;
+    display: flex;
+    align-items: center;
+}
+
+.dk-btn-menu:hover {
+    color: #475569;
+    background: #f1f5f9;
+}
+
+.dk-floating-menu {
+    position: absolute;
+    top: calc(100% + 4px);
+    right: 0;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+    z-index: 100;
+    min-width: 130px;
+    padding: 6px;
+    animation: dkMenuIn 0.15s ease-out;
+}
+
+@keyframes dkMenuIn {
+    from { opacity: 0; transform: translateY(-6px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+.dk-menu-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+    padding: 8px 12px;
+    border: none;
+    background: none;
+    font-size: 13px;
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+    border-radius: 7px;
+    cursor: pointer;
+    transition: background 0.15s;
+    text-align: left;
+}
+
+.dk-menu-edit  { color: #2563eb; }
+.dk-menu-hapus { color: #ef4444; }
+
+.dk-menu-edit:hover  { background: #eff6ff; }
+.dk-menu-hapus:hover { background: #fef2f2; }
+
+.dk-menu-divider {
+    height: 1px;
+    background: #f1f5f9;
+    margin: 4px 0;
+}
+
+/* ── MODAL ───────────────────────────────────────────────────────────────── */
+.dk-modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.35);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 200;
+    padding: 16px;
+}
+
+.dk-modal {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 28px;
+    width: 100%;
+    max-width: 460px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+    animation: dkModalIn 0.2s ease-out;
+}
+
+@keyframes dkModalIn {
+    from { opacity: 0; transform: scale(0.96); }
+    to   { opacity: 1; transform: scale(1); }
+}
+
+.dk-modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 22px;
+}
+
+.dk-modal-header h3 {
+    font-size: 16px;
+    font-weight: 700;
+    color: #1e293b;
+    margin: 0;
+}
+
+.dk-modal-close {
+    background: #f1f5f9;
+    border: none;
+    color: #64748b;
+    font-size: 18px;
+    border-radius: 8px;
+    padding: 4px 8px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    transition: background 0.2s;
+}
+
+.dk-modal-close:hover { background: #e2e8f0; }
+
+/* Form */
+.dk-modal-form { display: flex; flex-direction: column; gap: 16px; }
+
+.dk-form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.dk-form-group label {
+    font-size: 12px;
+    font-weight: 700;
+    color: #64748b;
+    letter-spacing: 0.4px;
+    margin:0;
+}
+
+.dk-form-group input,
+.dk-form-group select {
+    padding: 10px 14px;
+    border: 1px solid #e2e8f0;
+    border-radius: 9px;
+    font-size: 13px;
+    font-family: 'Inter', sans-serif;
+    color: #1e293b;
+    background: #f8fafc;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.dk-form-group input:focus,
+.dk-form-group select:focus {
+    outline: none;
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59,130,246,0.1);
+    background: #ffffff;
+}
+
+.dk-form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+}
+
+.dk-modal-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 4px;
+}
+
+.dk-btn-batal {
+    padding: 10px 20px;
+    background: #f1f5f9;
+    border: none;
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #64748b;
+    cursor: pointer;
+    font-family: 'Inter', sans-serif;
+    transition: background 0.2s;
+}
+
+.dk-btn-batal:hover { background: #e2e8f0; }
+
+.dk-btn-simpan {
+    padding: 10px 20px;
+    background: #2563eb;
+    border: none;
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #ffffff;
+    cursor: pointer;
+    font-family: 'Inter', sans-serif;
+    transition: background 0.2s;
+}
+
+.dk-btn-simpan:hover { background: #1d4ed8; }
+
+/*PAGINATION*/
+.dk-pagination-container {
+    padding: 0;
+}
+
+.dk-pagination {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    padding: 10px 16px;
+    background-color: #fff;
+    border-top: 1px solid #f1f5f9;
+    border-radius: 0 0 14px 14px;
+}
+
+.dk-pagination-info {
+    font-size: 11px;
+    font-weight: 700;
+    color: #64748b;
+    text-transform: uppercase;
+    margin: 0;
+    line-height: 1;
+    align-self: center;
+}
+
+.dk-pagination-buttons {
+    display: flex;
+    gap: 8px;
+}
+
+.dk-btn-page {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #e2e8f0;
+    background: #fff;
+    border-radius: 6px;
+    color: #64748b;
+    cursor: pointer;
+    font-size: 13px;
+    transition: background 0.2s, color 0.2s;
+}
+
+.dk-btn-page:hover:not(:disabled):not(.active) {
+    background: #f1f5f9;
+    color: #1e293b;
+}
+
+.dk-btn-page:disabled {
+    cursor: not-allowed;
+    opacity: 0.4;
+}
+
+.dk-btn-page.active {
+    background-color: #2563eb;
+    color: #fff;
+    border-color: #2563eb;
+    box-shadow: 0 4px 10px rgba(37, 99, 235, 0.3);
+}
+
+
+/* ── RESPONSIVE ──────────────────────────────────────────────────────────── */
+@media (max-width: 900px) {
+    .dk-wrapper { margin-left: 0; width: 100%; padding: 16px; }
+    .dk-header  { flex-direction: column; align-items: flex-start; }
+}
+
+@media (max-width: 500px) {
+    .dk-form-row { grid-template-columns: 1fr; }
+}

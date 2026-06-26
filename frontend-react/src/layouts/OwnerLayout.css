@@ -1,0 +1,37 @@
+.owner-layout {
+    display: flex;
+    min-height: 100vh;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.main-area {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.navbar-container {
+    position: sticky;
+    top: 0;
+    width: 100%;
+    z-index: 10;
+}
+
+.content-page {
+    width: 100%;
+    flex: 1;
+    background-color: #f4f4f4;
+}
+
+@media (max-width: 768px) {
+    .main-area {
+        margin-left: 0;
+    }
+
+    .content-page {
+        padding: 16px;
+    }
+}

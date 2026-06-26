@@ -1,0 +1,411 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+/* ── WRAPPER ─────────────────────────────────────────────────────────────── */
+.ev-wrap {
+    background: #eeeff3;
+    padding: 28px 28px 40px;
+    margin-left: 260px;
+    min-height: 100vh;
+    font-family: 'Inter', sans-serif;
+}
+
+/* ── HEADER ──────────────────────────────────────────────────────────────── */
+.ev-header {
+    margin-bottom: 28px;
+}
+
+.ev-title {
+    font-size: 28px;
+    font-weight: 700;
+    color: #1e2535;
+    margin: 0 0 4px;
+}
+
+.ev-subtitle {
+    font-size: 13px;
+    color: #64748b;
+    margin: 0;
+}
+
+/* ── SENTIMENT CARDS ROW ─────────────────────────────────────────────────── */
+.ev-sentiment-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+/* ── BASE CARD ───────────────────────────────────────────────────────────── */
+.ev-card {
+    background: #fff;
+    border-radius: 14px;
+    padding: 20px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+}
+
+/* ── CARD CONTENT ────────────────────────────────────────────────────────── */
+.ev-card-label {
+    font-size: 11px;
+    font-weight: 700;
+    color: #64748b;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.ev-card-icon {
+    font-size: 16px;
+    color: #2563eb;
+    flex-shrink: 0;
+}
+
+.ev-card-big {
+    font-size: 38px;
+    font-weight: 800;
+    color: #1e2535;
+    line-height: 1;
+    margin-bottom: 6px;
+}
+
+.ev-card-sub {
+    font-size: 12px;
+    color: #64748b;
+}
+
+.ev-card-badge-row {
+    margin-top: 8px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+}
+
+/* ── BADGE TREN ──────────────────────────────────────────────────────────── */
+.ev-badge-up {
+    background: #14532d;
+    color: #4ade80;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 6px;
+    display: inline-flex;
+    align-items: center;
+    gap: 3px;
+}
+
+.ev-badge-down {
+    background: #3b1f1f;
+    color: #f87171;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 6px;
+    display: inline-flex;
+    align-items: center;
+    gap: 3px;
+}
+
+.ev-badge-neutral {
+    background: #1e293b;
+    color: #94a3b8;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 2px 8px;
+    border-radius: 6px;
+}
+
+/* ── PROGRESS BAR (PUAS vs KECEWA) ──────────────────────────────────────── */
+.ev-progress-bar {
+    height: 12px;
+    background: #e2e8f0;
+    border-radius: 6px;
+    overflow: hidden;
+    display: flex;
+    margin: 10px 0 8px;
+}
+
+.ev-progress-puas {
+    background: #4ade80;
+    height: 100%;
+    transition: width 0.4s ease;
+}
+
+.ev-progress-kecewa {
+    background: #ef4444;
+    height: 100%;
+    transition: width 0.4s ease;
+}
+
+.ev-progress-legend {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.ev-legend-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    color: #475569;
+}
+
+.ev-legend-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+/* ── CHARTS ROW ──────────────────────────────────────────────────────────── */
+.ev-charts-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.ev-chart-card {
+    background: #fff;
+    border-radius: 14px;
+    padding: 20px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+}
+
+.ev-chart-title {
+    font-size: 12px;
+    font-weight: 700;
+    color: #1e2535;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    margin-bottom: 14px;
+}
+
+/* ── TOP ISSUES ──────────────────────────────────────────────────────────── */
+.ev-issues-card {
+    background: #fff;
+    border-radius: 14px;
+    padding: 20px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+    margin-bottom: 20px;
+}
+
+.ev-section-title {
+    font-size: 12px;
+    font-weight: 700;
+    color: #1e2535;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    margin-bottom: 14px;
+}
+
+.ev-issues-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.ev-issue-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 14px;
+    background: #f8fafc;
+    border-radius: 10px;
+}
+
+.ev-issue-rank {
+    font-size: 13px;
+    font-weight: 700;
+    color: #94a3b8;
+    width: 20px;
+    flex-shrink: 0;
+}
+
+.ev-issue-keyword {
+    font-size: 14px;
+    color: #1e2535;
+    flex: 1;
+    font-weight: 500;
+}
+
+.ev-issue-badge {
+    background: #ef4444;
+    color: #fff;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 6px;
+    white-space: nowrap;
+}
+
+/* ── TABEL ULASAN ────────────────────────────────────────────────────────── */
+.ev-table-card {
+    background: #fff;
+    border-radius: 14px;
+    padding: 20px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+}
+
+.ev-controls {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    margin-bottom: 16px;
+    flex-wrap: wrap;
+}
+
+.ev-select {
+    padding: 8px 12px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    font-size: 13px;
+    color: #1e2535;
+    background: #f8fafc;
+    cursor: pointer;
+    font-family: 'Inter', sans-serif;
+}
+
+.ev-select:focus {
+    outline: none;
+    border-color: #2563eb;
+}
+
+.ev-search-wrap {
+    position: relative;
+    flex: 1;
+    min-width: 200px;
+}
+
+.ev-search-icon {
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #94a3b8;
+    font-size: 18px;
+    pointer-events: none;
+}
+
+.ev-search-input {
+    width: 100%;
+    padding: 8px 12px 8px 34px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    font-size: 13px;
+    color: #1e2535;
+    background: #f8fafc;
+    font-family: 'Inter', sans-serif;
+    box-sizing: border-box;
+}
+
+.ev-search-input:focus {
+    outline: none;
+    border-color: #2563eb;
+}
+
+/* ── TABLE ───────────────────────────────────────────────────────────────── */
+.ev-table-wrap {
+    overflow-x: auto;
+}
+
+.ev-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.ev-table th {
+    font-size: 11px;
+    font-weight: 700;
+    color: #64748b;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    padding: 8px 12px;
+    border-bottom: 2px solid #e2e8f0;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.ev-table td {
+    padding: 12px;
+    font-size: 13px;
+    color: #334155;
+    border-bottom: 1px solid #f1f5f9;
+    vertical-align: top;
+}
+
+.ev-table tr:hover td {
+    background: #f8fafc;
+}
+
+.ev-stars {
+    display: flex;
+    gap: 2px;
+}
+
+.ev-komentar {
+    max-width: 280px;
+    word-break: break-word;
+    line-height: 1.5;
+}
+
+/* ── EMPTY / ERROR / LOADING ─────────────────────────────────────────────── */
+.ev-empty {
+    text-align: center;
+    padding: 40px 20px;
+    color: #94a3b8;
+    font-size: 14px;
+}
+
+.ev-error {
+    color: #ef4444;
+    font-size: 13px;
+    padding: 12px;
+    background: #fee2e2;
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
+
+.ev-retry-btn {
+    margin-top: 8px;
+    padding: 6px 16px;
+    background: #2563eb;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 13px;
+    cursor: pointer;
+    font-family: 'Inter', sans-serif;
+}
+
+.ev-retry-btn:hover {
+    background: #1d4ed8;
+}
+
+.ev-loading {
+    color: #94a3b8;
+    font-size: 13px;
+    padding: 20px 0;
+    text-align: center;
+}
+
+/* ── RESPONSIVE ──────────────────────────────────────────────────────────── */
+@media (max-width: 900px) {
+    .ev-sentiment-row {
+        grid-template-columns: 1fr;
+    }
+
+    .ev-charts-row {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .ev-wrap {
+        padding: 16px;
+        margin-left: 0;
+    }
+}

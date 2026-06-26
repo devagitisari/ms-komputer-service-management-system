@@ -1,0 +1,179 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+.header-topnavbar-admin {
+    flex: 1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background-color: #ffffff;
+    border-bottom: 1px solid #e2e8f0;
+    height: 40px;
+    margin-left: 267px;
+}
+
+/* SEARCH BAR */
+.search-wrapper-admin {
+    display: flex;
+    align-items: center;
+    padding: 8px 16px;
+    border-radius: 6px;
+    width: 350px;
+}
+
+.search-icon-admin {
+    color: #94a3b8;
+    font-size: 20px;
+    margin-right: 10px;
+}
+
+.search-input-admin {
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #475569;
+    font-size: 14px;
+    width: 100%;
+}
+
+/* RIGHT SECTION */
+.navbar-actions-admin {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.action-icons-admin {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.nav-icon-md-admin {
+    font-size: 24px;
+    color: #64748b;
+    cursor: pointer;
+}
+
+/* Badge Notifikasi Merah */
+.icon-badge-wrapper-admin {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.notification-dot-admin {
+    position: absolute;
+    top: 2px;
+    right: 2px;
+    width: 8px;
+    height: 8px;
+    background-color: #ef4444;
+    border: 2px solid white;
+    border-radius: 50%;
+}
+
+.vertical-divider-admin {
+    width: 1px;
+    height: 30px;
+    background-color: #e2e8f0;
+}
+
+/* PROFILE */
+.profile-details-admin {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.user-info-admin {
+    display: flex;
+    flex-direction: column;
+    text-align: right;
+    line-height: 1.5;
+}
+
+.user-name-admin {
+    font-size: 14px;
+    font-weight: 700;
+    color: #1e293b;
+}
+
+.user-email-admin {
+    font-size: 11px;
+    color: #94a3b8;
+    font-weight: 500;
+}
+
+.profile-img-container-admin {
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: #ddd;
+}
+
+.profile-img-admin {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.action-icons-admin button {
+    background: none;
+    box-shadow: none;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.profile-adm-wrapper-admin {
+    position: relative;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.profileadm-dropdown-menu-admin {
+    position: absolute;
+    top: 110%;
+    right: 0;
+    background-color: white;
+    min-width: 180px;
+    box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    padding: 8px 0;
+    z-index: 100;
+    border: 1px solid #eee;
+}
+
+.dropdown-item-admin {
+    display: flex;
+    align-items: center;
+    padding: 10px 16px;
+    gap: 10px;
+    color: #333;
+    font-size: 14px;
+    transition: background 0.2s;
+}
+
+.dropdown-item-admin:hover {
+    color: #2c3e50;
+}
+
+.dropdown-icon-admin {
+    font-size: 18px;
+    color: #666;
+}
